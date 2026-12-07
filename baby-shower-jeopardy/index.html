@@ -3,336 +3,181 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Baby Shower Jeopardy</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<title>Emily's Baby Shower</title>
 <style>
-  :root{
-    --cream:#fbf6ee; --ink:#2f3a45; --sage:#9db8a6; --sage-d:#6f927c;
-    --blush:#f2c6c2; --blush-d:#d98d87; --sky:#bcd6e8; --sky-d:#6f9cbf;
-    --butter:#f6e3a8; --tile:#3d5a6c; --tile-h:#4a6d82; --gold:#f6d77a;
-  }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%}
-  body{
-    font-family:'Nunito',system-ui,sans-serif;color:var(--ink);
-    background:var(--cream);
-    background-image:
-      radial-gradient(circle at 8% 12%, rgba(242,198,194,.45) 0 120px, transparent 121px),
-      radial-gradient(circle at 92% 88%, rgba(188,214,232,.5) 0 160px, transparent 161px),
-      radial-gradient(circle at 95% 8%, rgba(246,227,168,.45) 0 80px, transparent 81px);
-    display:flex;flex-direction:column;min-height:100vh;
-  }
-  header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 28px 8px;flex-wrap:wrap}
-  h1{font-family:'Fraunces',serif;font-weight:800;font-size:clamp(28px,4vw,46px);letter-spacing:-.5px;line-height:1}
-  h1 span{color:var(--blush-d)}
-  .toolbar{display:flex;gap:8px;flex-wrap:wrap}
-  button{font-family:inherit;cursor:pointer;border:none}
-  .btn{background:#fff;border:2px solid var(--ink);color:var(--ink);font-weight:800;padding:8px 14px;border-radius:999px;font-size:14px;transition:transform .1s}
-  .btn:hover{transform:translateY(-1px)}
-  .btn.primary{background:var(--ink);color:#fff}
-  main{flex:1;padding:8px 28px 12px;display:flex;flex-direction:column}
-  .board{flex:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto repeat(5,1fr);gap:10px;min-height:440px}
-  .cat{
-    border-radius:14px;padding:12px 8px;text-align:center;display:flex;align-items:center;justify-content:center;
-    font-family:'Fraunces',serif;font-weight:800;font-size:clamp(16px,2vw,28px);line-height:1.15;min-height:74px;color:var(--ink)
-  }
-  .cat:nth-child(6n+1){background:var(--blush)} .cat:nth-child(6n+2){background:var(--sky)}
-  .cat:nth-child(6n+3){background:var(--butter)} .cat:nth-child(6n+4){background:var(--sage)}
-  .cat:nth-child(6n+5){background:#e4d3ef} .cat:nth-child(6n+6){background:#f8d4b4}
-  .tile{
-    background:var(--tile);color:var(--gold);border-radius:14px;
-    font-family:'Fraunces',serif;font-weight:800;font-size:clamp(22px,3.2vw,44px);
-    display:flex;align-items:center;justify-content:center;
-    box-shadow:inset 0 -5px 0 rgba(0,0,0,.18);transition:background .15s, transform .1s;
-  }
-  .tile:hover{background:var(--tile-h);transform:scale(1.02)}
-  .tile.used{background:#e7e1d6;color:transparent;box-shadow:none;cursor:default;transform:none}
-  .scores{display:flex;gap:12px;padding:12px 28px 22px;flex-wrap:wrap;justify-content:center}
-  .team{background:#fff;border-radius:16px;padding:10px 14px;min-width:170px;text-align:center;border:3px solid transparent;box-shadow:0 2px 0 rgba(0,0,0,.06)}
-  .team:nth-child(1){border-color:var(--blush-d)} .team:nth-child(2){border-color:var(--sky-d)}
-  .team:nth-child(3){border-color:var(--sage-d)} .team:nth-child(4){border-color:#b89a4e}
-  .team input{font-family:'Fraunces',serif;font-weight:800;font-size:18px;border:none;text-align:center;width:100%;background:transparent;color:var(--ink)}
-  .team input:focus{outline:2px dashed var(--sky-d);border-radius:6px}
-  .team .pts{font-size:30px;font-weight:800;margin:2px 0}
-  .team .pts.neg{color:#c0504d}
-  .adj{display:flex;gap:6px;justify-content:center}
-  .adj button{background:var(--cream);border-radius:8px;padding:3px 10px;font-weight:800;font-size:16px;color:var(--ink)}
+  body{background:#0a0a3a;color:#fff;font-family:Verdana,Geneva,Tahoma,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+  button{font-family:inherit;cursor:pointer}
+  .board{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:0.8fr repeat(5,1fr);gap:4px;padding:4px;background:#000}
+  .cat,.tile{background:#14146b;display:flex;align-items:center;justify-content:center;text-align:center;padding:6px}
+  .cat{font-weight:bold;font-size:clamp(16px,2.6vw,34px);line-height:1.15;text-shadow:2px 2px 0 #000}
+  .tile{border:none;color:#fff;font-weight:bold;font-size:clamp(24px,4vw,52px);text-shadow:2px 2px 0 #000}
+  .tile:hover{background:#1f1f8f}
+  .tile.used{color:transparent;cursor:default;background:#14146b;text-shadow:none}
+  .scores{display:flex;justify-content:center;gap:4px;background:#000;padding:0 4px 4px}
+  .team{flex:1;max-width:300px;background:#14146b;padding:6px;text-align:center}
+  .team .nm{font-size:14px;opacity:.9}
+  .team .pts{font-size:clamp(20px,2.6vw,32px);font-weight:bold}
+  .team .adj{display:flex;gap:4px;justify-content:center;margin-top:2px}
+  .team .adj button{background:#fff;color:#14146b;border:none;border-radius:3px;font-weight:bold;width:34px;height:26px;font-size:18px}
+  .team.active{outline:3px solid #ffcc00;outline-offset:-3px}
 
-  /* Modal */
-  .overlay{position:fixed;inset:0;background:var(--tile);display:none;flex-direction:column;align-items:center;justify-content:center;padding:4vh 6vw;z-index:10;color:#fff;text-align:center}
-  .overlay.open{display:flex;animation:pop .25s ease-out}
-  @keyframes pop{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}
-  .meta{font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--blush);font-size:clamp(14px,1.6vw,20px);margin-bottom:2vh}
-  .clue{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(28px,4.6vw,64px);line-height:1.15;max-width:1200px}
-  .answer{margin-top:4vh;font-size:clamp(22px,3.2vw,44px);font-weight:800;color:var(--gold);min-height:1.3em}
-  .answer small{display:block;font-size:.45em;color:#cfe0ea;font-weight:600;margin-top:6px}
-  .controls{margin-top:4vh;display:flex;flex-direction:column;align-items:center;gap:14px}
+  .overlay{position:fixed;inset:0;background:#14146b;display:none;flex-direction:column;align-items:center;justify-content:center;padding:5vh 6vw;text-align:center;z-index:5}
+  .overlay.open{display:flex}
+  .clue{font-size:clamp(28px,4.4vw,64px);font-weight:bold;line-height:1.25;text-shadow:3px 3px 0 #000;max-width:1300px}
+  .answer{margin-top:4vh;font-size:clamp(24px,3.4vw,48px);font-weight:bold;color:#ffcc00;text-shadow:2px 2px 0 #000;min-height:1.3em}
+  .ctrl{margin-top:4vh;display:flex;flex-direction:column;gap:14px;align-items:center}
+  .big{background:#fff;color:#14146b;border:none;border-radius:4px;font-weight:bold;font-size:20px;padding:10px 26px}
   .award{display:none;flex-wrap:wrap;gap:10px;justify-content:center}
   .award.show{display:flex}
-  .award .grp{background:rgba(255,255,255,.1);border-radius:12px;padding:8px 10px;display:flex;align-items:center;gap:8px}
-  .award .grp span{font-weight:800;min-width:70px}
-  .award button{padding:6px 12px;border-radius:8px;font-weight:800;font-size:15px}
-  .award .right{background:#bfe3c8;color:#1f4d2c} .award .wrong{background:#f4c3c0;color:#7a2421}
-  .obtn{background:var(--gold);color:var(--ink);font-weight:800;font-size:20px;padding:12px 28px;border-radius:999px}
-  .obtn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);font-size:16px;padding:8px 20px}
-  .dd{font-family:'Fraunces',serif;font-weight:800;font-size:clamp(48px,9vw,120px);color:var(--gold);text-shadow:0 4px 0 rgba(0,0,0,.2)}
-  .wager{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:3vh;font-size:20px}
-  .wager select,.wager input{font-family:inherit;font-size:20px;padding:8px 12px;border-radius:10px;border:none}
-  .wager input{width:140px}
-  .fj-wagers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;width:min(900px,100%);margin-top:3vh}
-  .fj-wagers .grp{background:rgba(255,255,255,.1);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:6px;align-items:center}
-  .fj-wagers input{width:120px;font-size:18px;padding:6px;border-radius:8px;border:none;text-align:center}
-  .fj-wagers .row{display:flex;gap:6px}
-  .hint{position:fixed;bottom:14px;left:0;right:0;font-size:13px;color:#cfe0ea;opacity:.8}
-  @media (max-width:700px){ .board{gap:5px} .cat{font-size:11px;min-height:56px;padding:6px 3px} .tile{border-radius:8px} header,main,.scores{padding-left:10px;padding-right:10px} }
+  .award .grp{background:rgba(0,0,0,.25);padding:8px 10px;border-radius:4px;display:flex;align-items:center;gap:8px}
+  .award .grp button{border:none;border-radius:3px;font-weight:bold;font-size:16px;padding:6px 12px}
+  .ok{background:#3cb371;color:#fff} .no{background:#d9534f;color:#fff}
+  .link{background:none;border:none;color:#fff;text-decoration:underline;font-size:15px}
+  .hint{position:fixed;bottom:12px;left:0;right:0;font-size:12px;opacity:.6}
+
+  .start{position:fixed;inset:0;background:rgba(10,10,58,.75);backdrop-filter:blur(4px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;z-index:10}
+  .start h1{font-size:clamp(28px,4vw,44px);text-shadow:2px 2px 0 #000}
+  .start select{font-size:18px;padding:4px 6px}
+  .start .row{display:flex;gap:8px}
+  .start p{font-size:13px;opacity:.85}
+  kbd{background:#fff;color:#000;border-radius:3px;padding:1px 5px;font-size:11px}
 </style>
 </head>
 <body>
-<header>
-  <h1>Baby Shower <span>Jeopardy!</span></h1>
-  <div class="toolbar">
-    <button class="btn" id="addTeam">+ Team</button>
-    <button class="btn" id="removeTeam">− Team</button>
-    <button class="btn primary" id="finalBtn">Final Jeopardy</button>
-    <button class="btn" id="resetBtn">New Game</button>
-  </div>
-</header>
-<main><div class="board" id="board"></div></main>
-<section class="scores" id="scores"></section>
+<div class="board" id="board"></div>
+<div class="scores" id="scores"></div>
 
 <div class="overlay" id="overlay">
-  <div class="meta" id="meta"></div>
-  <div id="ddBox"></div>
   <div class="clue" id="clue"></div>
   <div class="answer" id="answer"></div>
-  <div class="controls">
-    <button class="obtn" id="revealBtn">Reveal Answer</button>
+  <div class="ctrl">
+    <button class="big" id="revealBtn">Show Answer</button>
     <div class="award" id="award"></div>
-    <button class="obtn ghost" id="closeBtn">Back to Board</button>
+    <button class="link" id="closeBtn">Back to board</button>
   </div>
-  <div class="hint">Space = reveal · Esc = back to board</div>
+  <div class="hint">Space = show answer · Esc = back to board</div>
+</div>
+
+<div class="start" id="start">
+  <h1>Emily's Baby Shower</h1>
+  <div class="row">
+    <select id="teamCount">
+      <option value="1">1 team</option><option value="2">2 teams</option>
+      <option value="3" selected>3 teams</option><option value="4">4 teams</option>
+      <option value="5">5 teams</option><option value="6">6 teams</option>
+    </select>
+    <button class="big" id="startBtn" style="font-size:16px;padding:4px 14px">Start</button>
+  </div>
+  <p>Press <kbd>F11</kbd> for full-screen mode</p>
 </div>
 
 <script>
 const CATEGORIES = [
-  { name: "Baby Facts", clues: [
-    ["Adults have 206 of these, but babies are born with closer to 300.", "Bones"],
-    ["On day one, a newborn's stomach is only about the size of this small red fruit.", "A cherry"],
-    ["Most babies get their first one of these around 6 months old.", "A tooth"],
-    ["Newborns cry plenty, but they usually don't produce these until they're a few weeks old.", "Tears"],
-    ["Babies' kneecaps aren't bone yet. They're made of this flexible tissue.", "Cartilage"]
+  { name: "Baby Shower", clues: [
+    ["A baby is born without this part of their leg.", "What is a kneecap?"],
+    ["The most common first word spoken by a baby.", "What is Dada?"],
+    ["Full-term pregnancy typically lasts for this many weeks.", "What is 40 weeks?"],
+    ["Most babies get their first tooth around this age.", "What is 6 months old?"],
+    ["Babies are born with roughly this many bones, compared with 206 in most adults.", "What is 300?"]
   ]},
-  { name: "Nursery Rhymes & Lullabies", clues: [
-    ["He sat on a wall and had a great fall.", "Humpty Dumpty"],
-    ["Rock-a-bye baby, on this part of the tree.", "The treetop"],
-    ["She went to the cupboard to fetch her poor dog a bone.", "Old Mother Hubbard"],
-    ["This lullaby promises \"Mama's gonna buy you a mockingbird.\"", "Hush, Little Baby"],
-    ["In \"This Little Piggy,\" the third little piggy had this to eat.", "Roast beef"]
+  { name: "Nursery Rhymes", clues: [
+    ["Jack and Jill went up the hill to fetch ___.", "What is a pale of water?"],
+    ["The rain washed the itsy bitsy spider from this.", "What is a water spout?"],
+    ["This tune made famous by Mozart talks about stars, the alphabet, and even the noise sheep make.", "What is Twinkle Twinkle Little Star?"],
+    ["This child was often closely followed by her white fleece sheep.", "Who is Mary?"],
+    ["This elderly agricultural man is famous for his many vocal animals.", "Who is Old McDonald?"]
   ]},
-  { name: "Baby Gear", clues: [
-    ["This device lets you hear (or see) the baby from another room.", "A baby monitor"],
-    ["The \"binky\" by its more official name.", "A pacifier"],
-    ["Wrapping a newborn snugly in a blanket, burrito-style.", "Swaddling"],
-    ["This brand of diaper pail sounds like it should grant you three wishes.", "Diaper Genie"],
-    ["This baby food company owns the trademark on the word \"Onesies.\"", "Gerber"]
+  { name: "Baby Animals", clues: [
+    ["This name is shared by baby lions, tigers, and bears. (Oh my!)", "What is a cub?"],
+    ["The correct term for a baby elephant?", "What is a calf?"],
+    ["Before it becomes a hopping adult, a baby frog is known as a ___.", "What is a tadpole?"],
+    ["The correct term for a baby fox.", "What is a kit?"],
+    ["This prickly little animal from the shrew family, rolls up into a little ball for protection.", "What is a hoglet?"]
+  ]},
+  { name: "More Baby Shower", clues: [
+    ["On average, a baby goes through this many diapers a day.", "What is 8-12?"],
+    ["Often the first item of clothing a baby wears. They sell these for adults too.", "What is a onsie?"],
+    ["This is the first sense a baby develops.", "What is hearing?"],
+    ["These things go missing in the wash. They are adorable, but you'll never find a matching pair.", "What are socks?"],
+    ["Term used to describe wrapping a baby in a blanket to sleep.", "What is swaddle?"]
   ]}
 ];
-const FINAL = {
-  category: "Baby Names",
-  clue: "This girls' name topped the U.S. Social Security baby name list every year from 2019 through 2023.",
-  answer: "Olivia"
-};
 const VALUES = [100,200,300,400,500];
-const COLORS = ["Team Pink","Team Blue","Team Sage","Team Gold"];
 
 let state;
-function freshState(){
-  // One Daily Double hidden somewhere in the 300–500 rows
-  const col = Math.floor(Math.random()*CATEGORIES.length);
-  const row = 2 + Math.floor(Math.random()*3);
-  return { teams:[{name:"Team Pink",score:0},{name:"Team Blue",score:0}], used:{}, dd:col+"-"+row };
-}
-function save(){ try{ localStorage.setItem("bsj-state-v2", JSON.stringify(state)); }catch(e){} }
-function load(){
-  try{ const s = JSON.parse(localStorage.getItem("bsj-state-v2")); if(s && s.teams) return s; }catch(e){}
-  return freshState();
-}
-state = load();
+function save(){ try{ localStorage.setItem("emily-jeopardy", JSON.stringify(state)); }catch(e){} }
+function load(){ try{ const s = JSON.parse(localStorage.getItem("emily-jeopardy")); if(s && s.teams) return s; }catch(e){} return null; }
 
-const board = document.getElementById("board");
-const scoresEl = document.getElementById("scores");
-const overlay = document.getElementById("overlay");
-const metaEl = document.getElementById("meta");
-const clueEl = document.getElementById("clue");
-const answerEl = document.getElementById("answer");
-const revealBtn = document.getElementById("revealBtn");
+const board = document.getElementById("board"), scoresEl = document.getElementById("scores");
+const overlay = document.getElementById("overlay"), clueEl = document.getElementById("clue");
+const answerEl = document.getElementById("answer"), revealBtn = document.getElementById("revealBtn");
 const awardEl = document.getElementById("award");
-const ddBox = document.getElementById("ddBox");
-
-let current = null; // {col,row,value,isDD,isFinal}
+let current = null;
 
 function renderBoard(){
   board.innerHTML = "";
-  CATEGORIES.forEach(c => {
-    const d = document.createElement("div");
-    d.className = "cat"; d.textContent = c.name; board.appendChild(d);
-  });
-  VALUES.forEach((v,row) => {
-    CATEGORIES.forEach((c,col) => {
-      const key = col+"-"+row;
-      const t = document.createElement("button");
-      t.className = "tile" + (state.used[key] ? " used" : "");
-      t.textContent = "$" + v;
-      t.setAttribute("aria-label", c.name + " for " + v);
-      if(!state.used[key]) t.onclick = () => openClue(col,row);
-      board.appendChild(t);
-    });
-  });
+  CATEGORIES.forEach(c => { const d = document.createElement("div"); d.className = "cat"; d.textContent = c.name; board.appendChild(d); });
+  VALUES.forEach((v,row) => CATEGORIES.forEach((c,col) => {
+    const key = col+"-"+row, t = document.createElement("button");
+    t.className = "tile" + (state.used[key] ? " used" : "");
+    t.textContent = v;
+    if(!state.used[key]) t.onclick = () => openClue(col,row);
+    board.appendChild(t);
+  }));
 }
-
 function renderScores(){
   scoresEl.innerHTML = "";
-  state.teams.forEach((t,i) => {
-    const d = document.createElement("div");
-    d.className = "team";
-    d.innerHTML = `<input value="${t.name.replace(/"/g,'&quot;')}" aria-label="Team name">
-      <div class="pts ${t.score<0?'neg':''}">${t.score.toLocaleString()}</div>
-      <div class="adj"><button data-d="-100">−100</button><button data-d="100">+100</button></div>`;
-    d.querySelector("input").oninput = e => { t.name = e.target.value; save(); };
+  state.teams.forEach(t => {
+    const d = document.createElement("div"); d.className = "team";
+    d.innerHTML = `<div class="nm"></div><div class="pts">${t.score}</div>
+      <div class="adj"><button data-d="-100">−</button><button data-d="100">+</button></div>`;
+    d.querySelector(".nm").textContent = t.name;
     d.querySelectorAll(".adj button").forEach(b => b.onclick = () => { t.score += +b.dataset.d; save(); renderScores(); });
     scoresEl.appendChild(d);
   });
 }
-
-function buildAward(amount){
-  awardEl.innerHTML = "";
+function openClue(col,row){
+  const [clue,ans] = CATEGORIES[col].clues[row];
+  current = {col,row,value:VALUES[row],answer:ans};
+  clueEl.textContent = clue; answerEl.textContent = "";
+  revealBtn.style.display = ""; awardEl.classList.remove("show"); awardEl.innerHTML = "";
+  overlay.classList.add("open");
+}
+function reveal(){
+  if(!current || revealBtn.style.display === "none") return;
+  answerEl.textContent = current.answer; revealBtn.style.display = "none";
   state.teams.forEach(t => {
     const g = document.createElement("div"); g.className = "grp";
-    g.innerHTML = `<span>${t.name}</span><button class="right">✓ +${amount}</button><button class="wrong">✗ −${amount}</button>`;
-    g.querySelector(".right").onclick = () => { t.score += amount; finish(); };
-    g.querySelector(".wrong").onclick = () => { t.score -= amount; save(); renderScores(); g.style.opacity=.4; };
+    g.innerHTML = `<span></span><button class="ok">+${current.value}</button><button class="no">−${current.value}</button>`;
+    g.querySelector("span").textContent = t.name;
+    const amt = current.value;
+    g.querySelector(".ok").onclick = () => { t.score += amt; close(); };
+    g.querySelector(".no").onclick = () => { t.score -= amt; save(); renderScores(); g.style.opacity = .4; };
     awardEl.appendChild(g);
   });
-}
-
-function openClue(col,row){
-  const c = CATEGORIES[col];
-  const [clue,ans] = c.clues[row];
-  current = {col,row,value:VALUES[row],isDD: state.dd === col+"-"+row};
-  metaEl.textContent = c.name + " · $" + VALUES[row];
-  answerEl.innerHTML = ""; awardEl.classList.remove("show");
-  if(current.isDD){
-    clueEl.textContent = ""; revealBtn.style.display="none";
-    const maxW = Math.max(500, ...state.teams.map(t=>t.score));
-    ddBox.innerHTML = `<div class="dd">DAILY DOUBLE!</div>
-      <div class="wager">
-        <select id="ddTeam">${state.teams.map((t,i)=>`<option value="${i}">${t.name}</option>`).join("")}</select>
-        wagers <input id="ddAmt" type="number" min="0" max="${maxW}" value="${Math.min(500,maxW)}">
-        <button class="obtn" id="ddGo">Show Clue</button>
-      </div>`;
-    document.getElementById("ddGo").onclick = () => {
-      const ti = +document.getElementById("ddTeam").value;
-      const amt = Math.max(0, +document.getElementById("ddAmt").value || 0);
-      current.ddTeam = ti; current.ddAmt = amt;
-      ddBox.innerHTML = ""; clueEl.textContent = clue; revealBtn.style.display="";
-      metaEl.textContent = c.name + " · Daily Double · " + state.teams[ti].name + " wagers " + amt;
-    };
-  } else {
-    ddBox.innerHTML = ""; clueEl.textContent = clue; revealBtn.style.display="";
-  }
-  current.answer = ans;
-  overlay.classList.add("open");
-}
-
-function reveal(){
-  if(!current || revealBtn.style.display==="none") return;
-  answerEl.innerHTML = (current.isFinal?"":"What is… ") + current.answer + (current.isFinal?"":"?");
-  revealBtn.style.display = "none";
-  if(current.isFinal) return;
-  if(current.isDD){
-    const t = state.teams[current.ddTeam], amt = current.ddAmt;
-    awardEl.innerHTML = `<div class="grp"><span>${t.name}</span><button class="right">✓ +${amt}</button><button class="wrong">✗ −${amt}</button></div>`;
-    awardEl.querySelector(".right").onclick = () => { t.score += amt; finish(); };
-    awardEl.querySelector(".wrong").onclick = () => { t.score -= amt; finish(); };
-  } else buildAward(current.value);
   awardEl.classList.add("show");
 }
-
-function finish(){
-  if(current && !current.isFinal) state.used[current.col+"-"+current.row] = true;
-  save(); renderBoard(); renderScores();
-  overlay.classList.remove("open"); current = null;
+function close(){
+  if(current) state.used[current.col+"-"+current.row] = true;
+  current = null; save(); renderBoard(); renderScores(); overlay.classList.remove("open");
 }
-function closeOverlay(){
-  // Closing without awarding still retires the clue (nobody got it)
-  if(current && !current.isFinal && !(current.isDD && current.ddTeam===undefined)) state.used[current.col+"-"+current.row] = true;
-  finish();
-}
-
-function openFinal(){
-  current = {isFinal:true, answer:FINAL.answer};
-  metaEl.textContent = "Final Jeopardy · " + FINAL.category;
-  clueEl.textContent = ""; answerEl.innerHTML = ""; awardEl.classList.remove("show");
-  revealBtn.style.display = "none";
-  ddBox.innerHTML = `<div class="dd" style="font-size:clamp(36px,6vw,80px)">${FINAL.category}</div>
-    <p style="font-size:20px;margin-top:2vh">Each team writes down a secret wager, then show the clue.</p>
-    <button class="obtn" id="fjShow" style="margin-top:3vh">Show Clue</button>`;
-  document.getElementById("fjShow").onclick = () => {
-    ddBox.innerHTML = ""; clueEl.textContent = FINAL.clue;
-    answerEl.innerHTML = "";
-    revealBtn.style.display = "";
-    revealBtn.onclick = () => {
-      answerEl.innerHTML = "What is… " + FINAL.answer + "?";
-      revealBtn.style.display = "none";
-      const box = document.createElement("div"); box.className = "fj-wagers";
-      state.teams.forEach(t => {
-        const g = document.createElement("div"); g.className = "grp";
-        g.innerHTML = `<strong>${t.name}</strong><input type="number" min="0" placeholder="Wager">
-          <div class="row"><button class="obtn" style="font-size:15px;padding:6px 12px;background:#bfe3c8">✓ Right</button>
-          <button class="obtn" style="font-size:15px;padding:6px 12px;background:#f4c3c0">✗ Wrong</button></div>`;
-        const inp = g.querySelector("input"); const [r,w] = g.querySelectorAll(".row button");
-        r.onclick = () => { t.score += Math.max(0,+inp.value||0); save(); renderScores(); g.style.opacity=.4; };
-        w.onclick = () => { t.score -= Math.max(0,+inp.value||0); save(); renderScores(); g.style.opacity=.4; };
-        box.appendChild(g);
-      });
-      ddBox.appendChild(box);
-      ddBox.parentNode.insertBefore(ddBox, document.querySelector(".controls"));
-      revealBtn.onclick = reveal;
-    };
-  };
-  overlay.classList.add("open");
-}
-
 revealBtn.onclick = reveal;
-document.getElementById("closeBtn").onclick = closeOverlay;
-document.getElementById("finalBtn").onclick = openFinal;
-document.getElementById("resetBtn").onclick = () => {
-  if(confirmReset()){ const names = state.teams.map(t=>t.name); state = freshState();
-    state.teams = names.map(n=>({name:n,score:0})); save(); renderBoard(); renderScores(); }
-};
-function confirmReset(){
-  const b = document.getElementById("resetBtn");
-  if(b.dataset.armed){ delete b.dataset.armed; b.textContent="New Game"; return true; }
-  b.dataset.armed = "1"; b.textContent = "Tap again to reset";
-  setTimeout(()=>{ delete b.dataset.armed; b.textContent="New Game"; }, 3000);
-  return false;
-}
-document.getElementById("addTeam").onclick = () => {
-  if(state.teams.length>=4) return;
-  state.teams.push({name:COLORS[state.teams.length],score:0}); save(); renderScores();
-};
-document.getElementById("removeTeam").onclick = () => {
-  if(state.teams.length<=1) return; state.teams.pop(); save(); renderScores();
-};
+document.getElementById("closeBtn").onclick = close;
 document.addEventListener("keydown", e => {
   if(!overlay.classList.contains("open")) return;
-  if(e.target.tagName==="INPUT" || e.target.tagName==="SELECT") return;
-  if(e.code==="Space"){ e.preventDefault(); revealBtn.click(); }
-  if(e.key==="Escape") closeOverlay();
+  if(e.code === "Space"){ e.preventDefault(); reveal(); }
+  if(e.key === "Escape") close();
 });
-
+document.getElementById("startBtn").onclick = () => {
+  const n = +document.getElementById("teamCount").value;
+  state = { used:{}, teams: Array.from({length:n}, (_,i) => ({name:"Team "+(i+1), score:0})) };
+  save(); renderBoard(); renderScores();
+  document.getElementById("start").style.display = "none";
+};
+// Show the board behind the start screen; resume a game in progress if one was saved
+state = load() || { used:{}, teams:[] };
 renderBoard(); renderScores();
 </script>
 </body>
