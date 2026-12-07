@@ -5,6 +5,7 @@ project:
     - prospecting-portfolio/index.html
     - project-summit/index.html
     - project-summit/Project-Summit-Workbook.xlsx
+    - baby-shower-jeopardy/index.html
 
 website:
   title: "Your_Name - Data Science Portfolio"
