@@ -22,9 +22,12 @@
   }
   button{font-family:inherit;cursor:pointer}
   .card{background:var(--paper);border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-8px;border-radius:6px;box-shadow:0 2px 10px rgba(79,111,148,.12)}
-  .title{display:flex;align-items:center;justify-content:center;gap:14px;padding:4px 0 0}
+  .title{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;padding:4px 0 0}
   .title img{height:clamp(44px,7vh,72px)}
   .title h2{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(34px,5.4vh,60px);line-height:1;color:var(--ink)}
+  .reset{position:absolute;right:0;top:50%;transform:translateY(-50%);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:999px;font-weight:700;font-variant:small-caps;letter-spacing:2px;font-size:18px;padding:4px 18px}
+  .reset:hover{background:#fff}
+  .reset.armed{background:var(--ink);color:#fff}
   .board{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:0.8fr repeat(5,1fr);gap:10px;padding:18px}
   .cat,.tile{display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;border-radius:6px}
   .cat{font-variant:small-caps;letter-spacing:2px;font-weight:700;font-size:clamp(18px,2.4vw,32px);line-height:1.05;color:var(--ink-d);border-bottom:1px solid var(--line);border-radius:0}
@@ -68,7 +71,7 @@
 </style>
 </head>
 <body>
-<div class="title"><img src="bear.png" alt=""><h2>Riley's Baby Shower</h2><img src="bear.png" alt="" style="transform:scaleX(-1)"></div>
+<div class="title"><img src="bear.png" alt=""><h2>Riley's Baby Shower</h2><img src="bear.png" alt="" style="transform:scaleX(-1)"><button class="reset" id="resetBtn">Reset</button></div>
 <div class="board card" id="board"></div>
 <div class="scores" id="scores"></div>
 
@@ -201,6 +204,19 @@ document.getElementById("startBtn").onclick = () => {
   state = { used:{}, teams: Array.from({length:n}, (_,i) => ({name:"Team "+(i+1), score:0})) };
   save(); renderBoard(); renderScores();
   document.getElementById("start").style.display = "none";
+};
+const resetBtn = document.getElementById("resetBtn");
+resetBtn.onclick = () => {
+  if(!resetBtn.classList.contains("armed")){
+    resetBtn.classList.add("armed"); resetBtn.textContent = "Tap again to reset";
+    setTimeout(() => { resetBtn.classList.remove("armed"); resetBtn.textContent = "Reset"; }, 3000);
+    return;
+  }
+  resetBtn.classList.remove("armed"); resetBtn.textContent = "Reset";
+  state = { used:{}, teams:[] };
+  try{ localStorage.removeItem("riley-jeopardy"); }catch(e){}
+  renderBoard(); renderScores();
+  document.getElementById("start").style.display = "";
 };
 // Show the board behind the start screen; resume a game in progress if one was saved
 state = load() || { used:{}, teams:[] };
