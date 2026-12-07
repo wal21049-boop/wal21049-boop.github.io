@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emily's Baby Shower</title>
+<title>Riley's Baby Shower</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%}
@@ -61,7 +61,7 @@
 </div>
 
 <div class="start" id="start">
-  <h1>Emily's Baby Shower</h1>
+  <h1>Riley's Baby Shower</h1>
   <div class="row">
     <select id="teamCount">
       <option value="1">1 team</option><option value="2">2 teams</option>
@@ -107,8 +107,8 @@ const CATEGORIES = [
 const VALUES = [100,200,300,400,500];
 
 let state;
-function save(){ try{ localStorage.setItem("emily-jeopardy", JSON.stringify(state)); }catch(e){} }
-function load(){ try{ const s = JSON.parse(localStorage.getItem("emily-jeopardy")); if(s && s.teams) return s; }catch(e){} return null; }
+function save(){ try{ localStorage.setItem("riley-jeopardy", JSON.stringify(state)); }catch(e){} }
+function load(){ try{ const s = JSON.parse(localStorage.getItem("riley-jeopardy")); if(s && s.teams) return s; }catch(e){} return null; }
 
 const board = document.getElementById("board"), scoresEl = document.getElementById("scores");
 const overlay = document.getElementById("overlay"), clueEl = document.getElementById("clue");
