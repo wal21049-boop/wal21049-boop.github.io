@@ -27,7 +27,7 @@
   .title h2{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(34px,5.4vh,60px);line-height:1;color:var(--ink)}
   .reset{position:absolute;right:0;top:50%;transform:translateY(-50%);background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:999px;font-weight:700;font-variant:small-caps;letter-spacing:2px;font-size:18px;padding:4px 18px}
   .reset:hover{background:#fff}
-  .reset.armed{background:var(--ink);color:#fff}
+  .reset:disabled{opacity:.4;cursor:default}
   .board{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:0.8fr repeat(5,1fr);gap:10px;padding:18px}
   .cat,.tile{display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;border-radius:6px}
   .cat{font-variant:small-caps;letter-spacing:2px;font-weight:700;font-size:clamp(18px,2.4vw,32px);line-height:1.05;color:var(--ink-d);border-bottom:1px solid var(--line);border-radius:0}
@@ -71,7 +71,7 @@
 </style>
 </head>
 <body>
-<div class="title"><img src="bear.png" alt=""><h2>Riley's Baby Shower</h2><img src="bear.png" alt="" style="transform:scaleX(-1)"><button class="reset" id="resetBtn">Reset</button></div>
+<div class="title"><img src="bear.png" alt=""><h2>Riley's Baby Shower</h2><img src="bear.png" alt="" style="transform:scaleX(-1)"><button class="reset" id="resetBtn" title="Undo the last move">↶ Undo</button></div>
 <div class="board card" id="board"></div>
 <div class="scores" id="scores"></div>
 
@@ -163,13 +163,13 @@ function renderScores(){
     d.innerHTML = `<div class="nm"></div><div class="pts">${t.score}</div>
       <div class="adj"><button data-d="-100">−</button><button data-d="100">+</button></div>`;
     d.querySelector(".nm").textContent = t.name;
-    d.querySelectorAll(".adj button").forEach(b => b.onclick = () => { t.score += +b.dataset.d; save(); renderScores(); });
+    d.querySelectorAll(".adj button").forEach(b => b.onclick = () => { pushHistory(snapshot()); t.score += +b.dataset.d; save(); renderScores(); });
     scoresEl.appendChild(d);
   });
 }
 function openClue(col,row){
   const [clue,ans] = CATEGORIES[col].clues[row];
-  current = {col,row,value:VALUES[row],answer:ans};
+  current = {col,row,value:VALUES[row],answer:ans,before:snapshot()};
   clueEl.textContent = clue; answerEl.textContent = "";
   revealBtn.style.display = ""; awardEl.classList.remove("show"); awardEl.innerHTML = "";
   overlay.classList.add("open");
@@ -189,7 +189,7 @@ function reveal(){
   awardEl.classList.add("show");
 }
 function close(){
-  if(current) state.used[current.col+"-"+current.row] = true;
+  if(current){ pushHistory(current.before); state.used[current.col+"-"+current.row] = true; }
   current = null; save(); renderBoard(); renderScores(); overlay.classList.remove("open");
 }
 revealBtn.onclick = reveal;
@@ -201,23 +201,24 @@ document.addEventListener("keydown", e => {
 });
 document.getElementById("startBtn").onclick = () => {
   const n = +document.getElementById("teamCount").value;
+  history = []; updateUndo();
   state = { used:{}, teams: Array.from({length:n}, (_,i) => ({name:"Team "+(i+1), score:0})) };
   save(); renderBoard(); renderScores();
   document.getElementById("start").style.display = "none";
 };
 const resetBtn = document.getElementById("resetBtn");
+// Undo: every finished clue (and every +/− tap) saves a snapshot of the game from just before it
+let history = [];
+function snapshot(){ return JSON.stringify({used:state.used, teams:state.teams}); }
+function pushHistory(snap){ history.push(snap); if(history.length > 50) history.shift(); updateUndo(); }
+function updateUndo(){ resetBtn.disabled = history.length === 0; }
 resetBtn.onclick = () => {
-  if(!resetBtn.classList.contains("armed")){
-    resetBtn.classList.add("armed"); resetBtn.textContent = "Tap again to reset";
-    setTimeout(() => { resetBtn.classList.remove("armed"); resetBtn.textContent = "Reset"; }, 3000);
-    return;
-  }
-  resetBtn.classList.remove("armed"); resetBtn.textContent = "Reset";
-  state = { used:{}, teams:[] };
-  try{ localStorage.removeItem("riley-jeopardy"); }catch(e){}
-  renderBoard(); renderScores();
-  document.getElementById("start").style.display = "";
+  if(!history.length) return;
+  const prev = JSON.parse(history.pop());
+  state.used = prev.used; state.teams = prev.teams;
+  save(); renderBoard(); renderScores(); updateUndo();
 };
+updateUndo();
 // Show the board behind the start screen; resume a game in progress if one was saved
 state = load() || { used:{}, teams:[] };
 renderBoard(); renderScores();
