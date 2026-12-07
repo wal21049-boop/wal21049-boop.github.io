@@ -4,52 +4,75 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Riley's Baby Shower</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
+  :root{--ink:#4f6f94;--ink-d:#3e5a7c;--line:#9db4cd;--paper:#fbf9f4;--gingham:rgba(150,180,214,.38)}
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%}
-  body{background:#0a0a3a;color:#fff;font-family:Verdana,Geneva,Tahoma,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+  body{
+    color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;
+    display:flex;flex-direction:column;overflow:hidden;padding:14px 18px;gap:10px;
+    background-color:#f7f6f2;
+    background-image:
+      linear-gradient(90deg,var(--gingham) 50%,transparent 50%),
+      linear-gradient(0deg,var(--gingham) 50%,transparent 50%);
+    background-size:64px 64px;
+  }
   button{font-family:inherit;cursor:pointer}
-  .board{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:0.8fr repeat(5,1fr);gap:4px;padding:4px;background:#000}
-  .cat,.tile{background:#14146b;display:flex;align-items:center;justify-content:center;text-align:center;padding:6px}
-  .cat{font-weight:bold;font-size:clamp(16px,2.6vw,34px);line-height:1.15;text-shadow:2px 2px 0 #000}
-  .tile{border:none;color:#fff;font-weight:bold;font-size:clamp(24px,4vw,52px);text-shadow:2px 2px 0 #000}
-  .tile:hover{background:#1f1f8f}
-  .tile.used{color:transparent;cursor:default;background:#14146b;text-shadow:none}
-  .scores{display:flex;justify-content:center;gap:4px;background:#000;padding:0 4px 4px}
-  .team{flex:1;max-width:300px;background:#14146b;padding:6px;text-align:center}
-  .team .nm{font-size:14px;opacity:.9}
-  .team .pts{font-size:clamp(20px,2.6vw,32px);font-weight:bold}
-  .team .adj{display:flex;gap:4px;justify-content:center;margin-top:2px}
-  .team .adj button{background:#fff;color:#14146b;border:none;border-radius:3px;font-weight:bold;width:34px;height:26px;font-size:18px}
-  .team.active{outline:3px solid #ffcc00;outline-offset:-3px}
+  .card{background:var(--paper);border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-8px;border-radius:6px;box-shadow:0 2px 10px rgba(79,111,148,.12)}
+  .title{display:flex;align-items:center;justify-content:center;gap:14px;padding:4px 0 0}
+  .title img{height:clamp(44px,7vh,72px)}
+  .title h2{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(34px,5.4vh,60px);line-height:1;color:var(--ink)}
+  .board{flex:1;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:0.8fr repeat(5,1fr);gap:10px;padding:18px}
+  .cat,.tile{display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;border-radius:6px}
+  .cat{font-variant:small-caps;letter-spacing:2px;font-weight:700;font-size:clamp(18px,2.4vw,32px);line-height:1.05;color:var(--ink-d);border-bottom:1px solid var(--line);border-radius:0}
+  .tile{background:#fff;border:1px solid var(--line);color:var(--ink);font-weight:600;font-size:clamp(26px,4vw,54px);letter-spacing:1px;transition:background .15s,transform .1s}
+  .tile:hover{background:#eef3f9;transform:translateY(-1px)}
+  .tile.used{color:transparent;cursor:default;background:#eef2f6;border-style:dashed;transform:none}
+  .scores{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+  .team{flex:1;max-width:260px;padding:8px 10px 10px;text-align:center}
+  .team .nm{font-variant:small-caps;letter-spacing:2px;font-size:17px}
+  .team .pts{font-size:clamp(24px,3vw,34px);font-weight:700;line-height:1.1}
+  .team .adj{display:flex;gap:6px;justify-content:center;margin-top:2px}
+  .team .adj button{background:var(--ink);color:#fff;border:none;border-radius:999px;font-weight:700;width:34px;height:26px;font-size:18px}
+  .team.active{outline:2px solid var(--ink)}
 
-  .overlay{position:fixed;inset:0;background:#14146b;display:none;flex-direction:column;align-items:center;justify-content:center;padding:5vh 6vw;text-align:center;z-index:5}
+  .overlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:4vh 5vw;z-index:5;
+    background-color:#f7f6f2;background-image:linear-gradient(90deg,var(--gingham) 50%,transparent 50%),linear-gradient(0deg,var(--gingham) 50%,transparent 50%);background-size:64px 64px}
   .overlay.open{display:flex}
-  .clue{font-size:clamp(28px,4.4vw,64px);font-weight:bold;line-height:1.25;text-shadow:3px 3px 0 #000;max-width:1300px}
-  .answer{margin-top:4vh;font-size:clamp(24px,3.4vw,48px);font-weight:bold;color:#ffcc00;text-shadow:2px 2px 0 #000;min-height:1.3em}
+  .overlay .card{width:min(1300px,100%);min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6vh 6vw;position:relative}
+  .clue{font-size:clamp(30px,4.4vw,64px);font-weight:600;line-height:1.2;color:var(--ink-d);max-width:1100px}
+  .answer{margin-top:4vh;font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(34px,5vw,72px);color:var(--ink);min-height:1.3em}
   .ctrl{margin-top:4vh;display:flex;flex-direction:column;gap:14px;align-items:center}
-  .big{background:#fff;color:#14146b;border:none;border-radius:4px;font-weight:bold;font-size:20px;padding:10px 26px}
+  .big{background:var(--ink);color:#fff;border:none;border-radius:999px;font-weight:700;font-variant:small-caps;letter-spacing:2px;font-size:22px;padding:8px 30px}
+  .big:hover{background:var(--ink-d)}
   .award{display:none;flex-wrap:wrap;gap:10px;justify-content:center}
   .award.show{display:flex}
-  .award .grp{background:rgba(0,0,0,.25);padding:8px 10px;border-radius:4px;display:flex;align-items:center;gap:8px}
-  .award .grp button{border:none;border-radius:3px;font-weight:bold;font-size:16px;padding:6px 12px}
-  .ok{background:#3cb371;color:#fff} .no{background:#d9534f;color:#fff}
-  .link{background:none;border:none;color:#fff;text-decoration:underline;font-size:15px}
-  .hint{position:fixed;bottom:12px;left:0;right:0;font-size:12px;opacity:.6}
+  .award .grp{background:#fff;border:1px solid var(--line);padding:8px 12px;border-radius:999px;display:flex;align-items:center;gap:8px;font-size:18px}
+  .award .grp button{border:none;border-radius:999px;font-weight:700;font-size:17px;padding:4px 14px}
+  .ok{background:#8fb39a;color:#fff} .no{background:#d9a3a0;color:#fff}
+  .link{background:none;border:none;color:var(--ink);text-decoration:underline;font-size:18px}
+  .hint{position:absolute;bottom:18px;left:0;right:0;font-size:14px;opacity:.65}
 
-  .start{position:fixed;inset:0;background:rgba(10,10,58,.75);backdrop-filter:blur(4px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;z-index:10}
-  .start h1{font-size:clamp(28px,4vw,44px);text-shadow:2px 2px 0 #000}
-  .start select{font-size:18px;padding:4px 6px}
-  .start .row{display:flex;gap:8px}
-  .start p{font-size:13px;opacity:.85}
-  kbd{background:#fff;color:#000;border-radius:3px;padding:1px 5px;font-size:11px}
+  .start{position:fixed;inset:0;background:rgba(247,246,242,.55);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;z-index:10}
+  .start .card{display:flex;flex-direction:column;align-items:center;gap:12px;padding:36px 56px 30px;text-align:center}
+  .start .pre{font-variant:small-caps;letter-spacing:4px;font-size:20px}
+  .start h1{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(44px,6vw,76px);line-height:1;color:var(--ink)}
+  .start img{height:clamp(120px,22vh,190px)}
+  .start select{font-family:inherit;font-size:20px;font-weight:600;color:var(--ink);padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+  .start .row{display:flex;gap:10px;align-items:center}
+  .start p{font-size:15px;opacity:.8}
+  kbd{background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:3px;padding:0 5px;font-size:13px}
 </style>
 </head>
 <body>
-<div class="board" id="board"></div>
+<div class="title"><img src="bear.png" alt=""><h2>Riley's Baby Shower</h2><img src="bear.png" alt="" style="transform:scaleX(-1)"></div>
+<div class="board card" id="board"></div>
 <div class="scores" id="scores"></div>
 
-<div class="overlay" id="overlay">
+<div class="overlay" id="overlay"><div class="card">
   <div class="clue" id="clue"></div>
   <div class="answer" id="answer"></div>
   <div class="ctrl">
@@ -58,20 +81,23 @@
     <button class="link" id="closeBtn">Back to board</button>
   </div>
   <div class="hint">Space = show answer · Esc = back to board</div>
-</div>
+</div></div>
 
-<div class="start" id="start">
-  <h1>Riley's Baby Shower</h1>
+<div class="start" id="start"><div class="card">
+  <div class="pre">We can</div>
+  <h1>Bearly Wait</h1>
+  <img src="bear.png" alt="Teddy bear">
+  <div class="pre">Riley's Baby Shower Jeopardy</div>
   <div class="row">
     <select id="teamCount">
       <option value="1">1 team</option><option value="2">2 teams</option>
       <option value="3" selected>3 teams</option><option value="4">4 teams</option>
       <option value="5">5 teams</option><option value="6">6 teams</option>
     </select>
-    <button class="big" id="startBtn" style="font-size:16px;padding:4px 14px">Start</button>
+    <button class="big" id="startBtn">Start</button>
   </div>
   <p>Press <kbd>F11</kbd> for full-screen mode</p>
-</div>
+</div></div>
 
 <script>
 const CATEGORIES = [
@@ -130,7 +156,7 @@ function renderBoard(){
 function renderScores(){
   scoresEl.innerHTML = "";
   state.teams.forEach(t => {
-    const d = document.createElement("div"); d.className = "team";
+    const d = document.createElement("div"); d.className = "team card";
     d.innerHTML = `<div class="nm"></div><div class="pts">${t.score}</div>
       <div class="adj"><button data-d="-100">−</button><button data-d="100">+</button></div>`;
     d.querySelector(".nm").textContent = t.name;

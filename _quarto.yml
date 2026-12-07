@@ -6,6 +6,7 @@ project:
     - project-summit/index.html
     - project-summit/Project-Summit-Workbook.xlsx
     - baby-shower-jeopardy/index.html
+    - baby-shower-jeopardy/bear.png
 
 website:
   title: "Your_Name - Data Science Portfolio"
