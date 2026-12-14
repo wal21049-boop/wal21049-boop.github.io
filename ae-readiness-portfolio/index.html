@@ -16,7 +16,7 @@ h1,h2,h3{font-weight:800;line-height:1.08;margin:0 0 .4em}h2{font-size:clamp(28p
 p{margin:0 0 1em;max-width:68ch}img,video{max-width:100%;display:block}a{color:var(--brick)}
 .wrap{max-width:1240px;margin:auto;padding:0 clamp(16px,4vw,40px)}section{padding:56px 0;border-top:1px solid var(--rule)}
 .card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:20px}.grid{display:grid;gap:16px}.mt{margin-top:16px}
-.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 .time{display:inline-block;font-size:14px;font-weight:700;color:var(--brick);margin-bottom:8px}.lead{font-size:18px;color:var(--soft);margin-bottom:22px}
 .take{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px 24px}.take li{border-top:2px solid var(--ink);padding-top:8px}.take b{display:block;font-size:14px;color:var(--brick)}
 table{width:100%;border-collapse:collapse;background:var(--panel)}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-size:14px;color:var(--soft);font-weight:700}
@@ -59,11 +59,16 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <section id="identity"><div class="wrap">
 <span class="time">1 · 1.5 min</span>
 <h2>AE identity snapshot</h2>
+<p class="lead">An accounting student learning to sell. Winning business and serving clients well isn't taught in entry-level accounting, and it's what will set me apart.</p>
 <div class="facts">
 <div><b>ICP</b>CFOs at project-based companies with cash stuck in working capital</div>
 <div><b>Industries</b>Industrial automation, engineering, construction</div>
-<div><b>Strengths</b>Speaks CFO · disciplined discovery · has carried a revenue number</div>
 <div><b>Proof</b>2nd place, Stukent × Podium sales competition</div>
+</div>
+<div class="grid g3 mt">
+<div class="card"><h3>Speaks CFO</h3><p style="margin:0">Accounting training lets me talk cash flow, covenants and margin in the buyer's terms.</p></div>
+<div class="card"><h3>Discovery first</h3><p style="margin:0">I find the client's real problem before I pitch. Every FORTNA artifact traces back to Ravi's priorities.</p></div>
+<div class="card"><h3>Has carried a number</h3><p style="margin:0">Revenue Manager at RoofMaxx, now advising its executive team and training reps.</p></div>
 </div>
 <ul class="take">
 <li><b>Since the midterm</b>I stopped leading with more data and started leading with the buyer's certainty.</li>
@@ -77,9 +82,10 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <section id="messaging"><div class="wrap">
 <span class="time">2 · 2.5 min</span>
 <h2>Prospecting messaging</h2>
-<p class="lead">My Base44 app builds the full sequence: call opener, email, LinkedIn message, voicemail, pattern interrupt.</p>
+<p class="lead">I built a Base44 app to scale outreach. I enter the target buyer and their LinkedIn, it pulls and triangulates their information, then applies my message formula to build and send the full sequence: call opener, email, LinkedIn message, voicemail and pattern interrupt.</p>
 <a class="live" href="https://heavenly-prospect-pitch-flow.base44.app" target="_blank" rel="noopener">Open the Base44 prospecting app ↗</a>
 <ul class="take">
+<li><b>Why I built it</b>An AE runs dozens of accounts at once. Hand-writing five messages per buyer doesn't scale.</li>
 <li><b>Tailored to my ICP</b>Every touch opens with a working-capital fact a CFO can check.</li>
 <li><b>Clarity</b>Cut the email in half; swapped jargon for "$115M sitting in final acceptance."</li>
 <li><b>Personalization</b>Named his VP of Operations concern up front.</li>
@@ -97,6 +103,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <section id="profiling"><div class="wrap">
 <span class="time">3 · 2.5 min</span>
 <h2>Prospect profiling</h2>
+<p class="lead">I profiled the account before writing a word: an AI report for the facts and fit, then a DISC read on how Ravi makes decisions.</p>
 <div class="intel">
 <img src="media/fortna_account_intel.jpg" alt="AI account intelligence report on FORTNA showing a fit score of 73">
 <div class="card"><h3>AI fit score</h3><div class="fit">73</div><p style="color:var(--brick);font-weight:700;margin:4px 0 10px">Moderate fit · ready</p><p style="margin:0">Key signal: Aug 2026 lender-backed recap, about $1.8B of debt cut and lenders taking majority ownership.</p></div>
@@ -134,6 +141,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <section id="qualification"><div class="wrap">
 <span class="time">4 · 4 min</span>
 <h2>Enterprise deal qualification</h2>
+<p class="lead">Strong on the decision-maker and the value, with gaps in power and plan. The gap plan is how I close them.</p>
 <div class="opc">
 <div><b>Objective</b>Protect covenants, restore 18–20% margins, bid on growth.</div>
 <div><b>Problem</b>$115M stuck in 14 stalled sign-offs; 90–105 days to collect.</div>
@@ -157,8 +165,8 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 </tbody></table></div>
 </div>
 <ul class="take">
-<li><b>Biggest risk</b>The VP of Operations quietly vetoes.</li>
-<li><b>Biggest opportunity</b>Quantified pain, and the CFO owns the budget.</li>
+<li><b>Biggest risk</b>The VP of Operations quietly vetoes, or the delays turn out to be engineering problems.</li>
+<li><b>Biggest opportunity</b>Quantified pain, the CFO owns the budget, and the fee pays back in about 9 days.</li>
 <li><b>Next move</b>Agree the model, align leadership Thursday, launch a 3-project pilot.</li>
 </ul>
 </div></section>
@@ -173,6 +181,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <section id="presentation"><div class="wrap">
 <span class="time">5 · 3 min</span>
 <h2>Sales presentation: Ready, Set, Go</h2>
+<p class="lead">A nine-slide business case built to end on one decision: approve a 3-project pilot.</p>
 <div class="rsg">
 <div class="card"><small>Ready</small><b>Hook</b>"$1.4M a month."</div>
 <div class="card"><small>Set</small><b>Agenda</b>Goal, his four priorities, "anything to add?"</div>
@@ -183,7 +192,8 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <div class="deck" id="deck" tabindex="0" aria-label="Slide deck"></div>
 <ul class="take">
 <li><b>Structure</b>Every slide maps to one of Ravi's four priorities and ends on one decision.</li>
-<li><b>Sequencing lesson</b>Hook before agenda; assumptions before the ask.</li>
+<li><b>Sequencing lesson</b>Hook before agenda, so the agenda answers a question he now has. Assumptions before the ask, so nothing surprises him later.</li>
+<li><b>The ROI choice</b>I led with the conservative case, because that's the number a CFO holds you to.</li>
 </ul>
 </div></section>
 
@@ -194,6 +204,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <section id="body-language"><div class="wrap">
 <span class="time">6 · 1.5 min</span>
 <h2>Body language</h2>
+<p class="lead">On video, my face is the only body language the buyer sees, so I worked on looking at the lens, not my notes.</p>
 <div class="stills">
 <figure><img src="media/still_20.jpg" alt="Presenter during the opening hook"><figcaption>Hook: eye line, pause</figcaption></figure>
 <figure><img src="media/still_150.jpg" alt="Presenter during the plan slide"><figcaption>Plan: open gestures</figcaption></figure>
@@ -208,11 +219,12 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <section id="objections"><div class="wrap">
 <span class="time">7 · 3 min</span>
 <h2>Late-stage objection handling</h2>
+<p class="lead">Late objections are rarely about price. They're about who in the building could get hurt by saying yes.</p>
 <div class="scroll"><table class="stack"><thead><tr><th>Objection</th><th>Threat vector</th><th>Response</th></tr></thead><tbody id="obj"></tbody></table></div>
 <ul class="take">
 <li><b>Threat vector logic</b>Answer what the buyer is protecting, not the words.</li>
 <li><b>Emotional sequencing</b>Acknowledge, label, ask, then give evidence.</li>
-<li><b>Lesson</b>The best answer is often an earlier slide.</li>
+<li><b>Lesson</b>The best answer is often an earlier slide. The Ops safeguard in my pitch defused the hardest objection before he raised it.</li>
 </ul>
 </div></section>
 
@@ -222,6 +234,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <section id="negotiation"><div class="wrap">
 <span class="time">8 · 3 min</span>
 <h2>Negotiation lab</h2>
+<p class="lead">I planned my walk-away before the meeting and negotiated on interests, not positions.</p>
 <div class="np"><q>We help companies get paid for work they've already done, so their people can stop surviving and start building again.</q><small>Noble Purpose</small></div>
 <div class="grid g2">
 <div class="card"><h3>Planning sheet</h3><table class="stack"><thead><tr><th>Item</th><th>Plan</th></tr></thead><tbody>
@@ -238,7 +251,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <ul class="take">
 <li><b>Uncovered interests</b>Calibrated "what" and "how" questions.</li>
 <li><b>Protected value</b>Traded timing and performance terms, never price alone.</li>
-<li><b>Noble Purpose</b>Shifted me from defending a fee to solving his problem.</li>
+<li><b>Noble Purpose</b>Shifted me from defending a fee to solving his problem, which made me comfortable offering the stop clause.</li>
 </ul>
 </div></section>
 
@@ -251,6 +264,7 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <section id="influence"><div class="wrap">
 <span class="time">9 · 3 min</span>
 <h2>Influence psychology</h2>
+<p class="lead">Each buyer in the deal buys for a different social need. I mapped them so each one hears what matters to them.</p>
 <div class="needs" id="needs"></div>
 <div class="fate">
 <div><b>F</b>Focus: his number first</div>
@@ -272,11 +286,12 @@ footer{background:var(--ink);color:var(--bg);padding:26px 0;font-size:15px}foote
 <section id="readiness" class="closing"><div class="wrap">
 <span class="time">10 · 1 min</span>
 <h2>AE readiness reflection</h2>
+<p class="lead" style="color:#fff;opacity:.9">One deal, run end to end: research, outreach, discovery, a defensible business case, objections and a negotiated close.</p>
 <ul class="take">
 <li><b>Buyers</b>They fear being wrong more than the price.</li>
 <li><b>Myself</b>My accounting brain sells when I lead with their numbers.</li>
 <li><b>Improving</b>Silence after the ask; multi-threading earlier.</li>
-<li><b>Why I'm ready</b>I ran one deal end to end, from research to negotiated close.</li>
+<li><b>Why I'm ready</b>I did it here for a CFO, and I can do it for your buyers.</li>
 </ul>
 <p class="thanks">Thank you for a semester of hard feedback and real reps.</p>
 </div></section>
