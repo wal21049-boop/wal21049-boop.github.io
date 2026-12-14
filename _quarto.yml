@@ -5,6 +5,8 @@ project:
     - prospecting-portfolio/index.html
     - project-summit/index.html
     - project-summit/Project-Summit-Workbook.xlsx
+    - ae-readiness-portfolio/index.html
+    - ae-readiness-portfolio/media/*
     - baby-shower-jeopardy/index.html
     - baby-shower-jeopardy/bear.png
 
