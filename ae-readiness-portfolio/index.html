@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AE Readiness Portfolio</title>
-<meta name="claude:search" content="An account executive readiness portfolio for a B2B sales course, built around one enterprise deal from first touch to negotiation. Ten timed sections cover seller identity, prospecting messages, buyer profiling, deal qualification, an embedded sales presentation recording, body language, objection handling, negotiation, influence psychology and a closing reflection. Styled like a ruled planning document with brick-red accents.">
+<meta name="claude:search" content="An account executive readiness portfolio for a B2B sales course, built around one enterprise deal from first touch to negotiation. Ten short sections show seller identity, prospecting, buyer profiling, deal qualification, an embedded sales presentation recording, body language, objection handling, negotiation, influence psychology and a closing reflection. Styled like a ruled planning document with brick-red accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--panel:light-dark(#fff,#211e1b);--ink:light-dark(#141210,#ece8e2);--soft:light-dark(#5b554e,#a9a198);--rule:light-dark(#cfcac2,#3a3530);--brick:light-dark(#c8371e,#ec6a4f);--tint:light-dark(#f4ddd6,#3a201a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:800;line-height:1.08;margin:0 0 .4em}h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:19px;line-height:1.25}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.08;margin:0 0 .4em}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:18px;line-height:1.25}
 p{margin:0 0 1em;max-width:68ch}img,video{max-width:100%;display:block}a{color:var(--brick)}
-.wrap{max-width:1240px;margin:auto;padding:0 clamp(16px,4vw,40px)}section{padding:72px 0;border-top:1px solid var(--rule)}
-.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:22px}.grid{display:grid;gap:18px}
-.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-.time{display:inline-block;font-size:14px;font-weight:700;color:var(--brick);margin-bottom:10px}.lead{font-size:19px;color:var(--soft)}
-.draft{display:inline-block;font-size:13px;color:var(--soft);border:1px dashed var(--rule);border-radius:4px;padding:1px 8px;margin-bottom:12px}
-table{width:100%;border-collapse:collapse;background:var(--panel)}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-size:14px;color:var(--soft);font-weight:700}
+.wrap{max-width:1240px;margin:auto;padding:0 clamp(16px,4vw,40px)}section{padding:56px 0;border-top:1px solid var(--rule)}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:20px}.grid{display:grid;gap:16px}.mt{margin-top:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.time{display:inline-block;font-size:14px;font-weight:700;color:var(--brick);margin-bottom:8px}.lead{font-size:18px;color:var(--soft);margin-bottom:22px}
+.take{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px 24px}.take li{border-top:2px solid var(--ink);padding-top:8px}.take b{display:block;font-size:14px;color:var(--brick)}
+table{width:100%;border-collapse:collapse;background:var(--panel)}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--rule);vertical-align:top}th{font-size:14px;color:var(--soft);font-weight:700}
 .scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -31,22 +31,21 @@ table{width:100%;border-collapse:collapse;background:var(--panel)}th,td{text-ali
 <style>
 header{background:var(--ink);color:var(--bg)}
 .hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end;padding-top:56px}
-.hero h1{font-size:clamp(38px,6vw,64px);margin-bottom:18px}.hero .id{font-size:clamp(19px,2.2vw,23px);line-height:1.4;max-width:30ch;margin-bottom:26px}
-.hero .meta{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:15px;padding-bottom:48px;opacity:.82}
-.hero figure{margin:0;align-self:stretch;display:flex;align-items:flex-end}.hero img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:6px 6px 0 0}
+.hero h1{font-size:clamp(38px,6vw,64px);margin-bottom:18px}
+.hero .meta{font-size:17px;padding-bottom:48px;opacity:.85}
+.hero figure{margin:0}.hero img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 20%;border-radius:6px 6px 0 0}
 .who{color:var(--brick);font-weight:700;margin-bottom:10px}
-nav{position:static;background:var(--panel);border-bottom:1px solid var(--rule);z-index:5}nav .scroll{display:flex;gap:6px;padding:8px 0;white-space:nowrap}
+nav{background:var(--panel);border-bottom:1px solid var(--rule);z-index:5}nav .scroll{display:flex;gap:6px;padding:8px 0;white-space:nowrap}
 nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;padding:10px 12px;border-radius:4px}nav a:hover,nav a:focus-visible{background:var(--tint);outline:none}
 @media(min-width:900px){nav{position:sticky;top:0}}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.hero figure{max-width:340px}.hero .meta{padding-bottom:0}}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero figure{max-width:320px}.hero .meta{padding-bottom:0}}
 </style>
 <header>
 <div class="wrap hero">
 <div>
-<div class="who">Jacob Walker · BYU-Idaho · MKT sales program, Fall 2026</div>
+<div class="who">Jacob Walker · BYU-Idaho · Fall 2026</div>
 <h1>AE readiness portfolio</h1>
-<p class="id">I sell like an auditor: I find where the cash is stuck, prove it with the buyer's own numbers, and ask for a small, safe next step.</p>
-<div class="meta"><span>One deal, start to finish: Alvarez &amp; Marsal → FORTNA, CFO Ravi</span><span>10 sections · about 25 minutes</span></div>
+<div class="meta">One deal, start to finish: Alvarez &amp; Marsal → FORTNA, CFO Ravi</div>
 </div>
 <figure><img src="media/headshot.jpg" alt="Jacob Walker headshot"></figure>
 </div>
@@ -54,312 +53,249 @@ nav a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;pad
 <nav aria-label="Sections"><div class="wrap scroll" id="nav"></div></nav>
 
 <style>
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:0;border:1px solid var(--rule);border-radius:6px;background:var(--panel);margin:26px 0}
-.facts div{padding:18px 20px;border-right:1px solid var(--rule)}.facts div:last-child{border-right:0}.facts b{display:block;font-size:15px;color:var(--soft);font-weight:500;margin-bottom:4px}
-.str{counter-reset:s}.str .card h3{display:flex;gap:10px;align-items:baseline}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));border:1px solid var(--rule);border-radius:6px;background:var(--panel)}
+.facts div{padding:16px 20px;border-right:1px solid var(--rule)}.facts div:last-child{border-right:0}.facts b{display:block;font-size:14px;color:var(--soft);font-weight:500}
 </style>
 <section id="identity"><div class="wrap">
-<span class="time">Section 1 · 1.5 min</span>
+<span class="time">1 · 1.5 min</span>
 <h2>AE identity snapshot</h2>
-<p class="lead">A CPA-track accounting student who learned to sell by carrying a revenue number, and now sells finance outcomes to finance buyers.</p>
 <div class="facts">
-<div><b>Ideal customer</b>CFOs at $500M–$2B project-based companies with cash stuck in working capital</div>
-<div><b>Industry focus</b>Industrial automation, engineering and construction, logistics tech</div>
-<div><b>Selling for</b>Alvarez &amp; Marsal, Turnaround &amp; Restructuring</div>
-<div><b>Proof</b>2nd place, Stukent × Podium sales competition (Oct 2026)</div>
+<div><b>ICP</b>CFOs at project-based companies with cash stuck in working capital</div>
+<div><b>Industries</b>Industrial automation, engineering, construction</div>
+<div><b>Strengths</b>Speaks CFO · disciplined discovery · has carried a revenue number</div>
+<div><b>Proof</b>2nd place, Stukent × Podium sales competition</div>
 </div>
-<div class="grid g3 str">
-<div class="card"><h3>Speaks CFO</h3><p>Accounting coursework and audit training let me talk cash conversion, covenants and margin in the buyer's own terms, then build an ROI model they can pressure-test.</p></div>
-<div class="card"><h3>Disciplined discovery</h3><p>I'd rather leave a meeting with four priorities written down than a pitch delivered. Every FORTNA artifact traces back to what Ravi said mattered.</p></div>
-<div class="card"><h3>Carried a number</h3><p>Two-plus years as Revenue Manager at RoofMaxx, and now advising its executive team and training reps, taught me pipeline is earned weekly.</p></div>
-</div>
-<div class="card" style="margin-top:18px">
-<h3>What I've learned about myself as a seller since the midterm</h3>
-<p>At the midterm I led with information: more slides, more data, more proof. Working the FORTNA deal showed me that a CFO doesn't buy the analysis; he buys certainty that the analysis will hold. My best moments came when I said less, named the risk before Ravi could, and offered a pilot with a built-in stop. My natural pull is still to fill silence, so I've practiced asking the closing question and then waiting. I'm most effective when I treat the deal like an audit: find the evidence, test the assumptions, and recommend only what I can defend.</p>
-</div>
+<ul class="take">
+<li><b>Since the midterm</b>I stopped leading with more data and started leading with the buyer's certainty.</li>
+<li><b>Still working on</b>Saying less and waiting after the ask.</li>
+</ul>
 </div></section>
 
 <style>
-.demo{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);border:1px solid var(--rule);border-radius:6px;background:var(--panel);overflow:hidden}
-.tabs{display:flex;flex-direction:column;border-right:1px solid var(--rule)}.tabs button{font:inherit;font-weight:500;text-align:left;background:none;border:0;border-bottom:1px solid var(--rule);color:var(--ink);padding:14px 18px;min-height:48px;cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}.tabs button:focus-visible{outline:3px solid var(--brick);outline-offset:-3px}
-.app{margin-top:14px}.live{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;border-radius:4px;margin:4px 0 6px}.live:hover,.live:focus-visible{background:var(--brick);color:#fff;outline:none}
-.msg{padding:24px 28px}.msg .sub{font-weight:700;margin-bottom:10px}.msg pre{font:inherit;white-space:pre-wrap;margin:0 0 16px;max-width:68ch}.msg .why{font-size:15px;color:var(--soft);border-top:1px solid var(--rule);padding-top:12px}
-.copy{font:inherit;font-size:14px;font-weight:700;background:var(--tint);color:var(--ink);border:0;border-radius:4px;padding:10px 14px;min-height:44px;cursor:pointer;margin-bottom:14px}
-@media(max-width:700px){.demo{grid-template-columns:1fr}.tabs{flex-direction:row;overflow-x:auto;border-right:0}.tabs button{flex:none;border-bottom:0;border-right:1px solid var(--rule)}}
+.live{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;border-radius:4px}.live:hover,.live:focus-visible{background:var(--brick);color:#fff;outline:none}
 </style>
 <section id="messaging"><div class="wrap">
-<span class="time">Section 2 · 2.5 min</span>
+<span class="time">2 · 2.5 min</span>
 <h2>Prospecting messaging</h2>
-<p class="lead">My Base44 prospecting app builds the full outreach set for a buyer. For Ravi, every touch was built around one number he can check: what stalled sign-offs cost him each month.</p>
-<p><a class="live" href="https://heavenly-prospect-pitch-flow.base44.app" target="_blank" rel="noopener">Open the live Base44 prospecting app ↗</a></p>
-<div class="card app"><h3>What the app does</h3><p>I built this Base44 app to generate a full outbound sequence for a target buyer: a call opener, email, LinkedIn message, voicemail and pattern interrupt. I used it to create my outreach to Ravi at FORTNA, and in the demo I'll walk through how it takes the prospect's situation and turns it into messages built around their numbers and priorities.</p></div>
-<div class="grid g2" style="margin-top:18px">
-<div class="card"><h3>How I tailored it to my ICP</h3><p>Finance leaders at project-based firms think in days sales outstanding, covenants and margin. Every touch opens with a working-capital fact and ends with a low-commitment ask, never a product description.</p></div>
-<div class="card"><h3>Personalization and clarity changes</h3><p>I cut the first email from 140 words to 70, replaced "optimize your revenue cycle" with "$115M sitting in final acceptance," and moved the VP of Operations concern into the message so Ravi sees I've already thought about his team.</p></div>
-</div>
+<p class="lead">My Base44 app builds the full sequence: call opener, email, LinkedIn message, voicemail, pattern interrupt.</p>
+<a class="live" href="https://heavenly-prospect-pitch-flow.base44.app" target="_blank" rel="noopener">Open the Base44 prospecting app ↗</a>
+<ul class="take">
+<li><b>Tailored to my ICP</b>Every touch opens with a working-capital fact a CFO can check.</li>
+<li><b>Clarity</b>Cut the email in half; swapped jargon for "$115M sitting in final acceptance."</li>
+<li><b>Personalization</b>Named his VP of Operations concern up front.</li>
+</ul>
 </div></section>
 
 <style>
-.disc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:14px 0 6px}.disc div{background:var(--bg);border-radius:4px;padding:10px 8px;text-align:center;font-size:14px}.disc div i{display:block;font-style:normal;font-weight:800;font-size:24px}
+.intel{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start}.intel img{border-radius:6px;border:1px solid var(--rule)}
+.fit{font-size:56px;font-weight:800;line-height:1}
+.disc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:10px 0 14px}.disc div{background:var(--bg);border-radius:4px;padding:8px;text-align:center;font-size:14px}.disc i{display:block;font-style:normal;font-weight:800;font-size:22px}
 .disc .hi{background:var(--ink);color:var(--bg)}.disc .mid{background:var(--tint)}
-.dd{display:grid;grid-template-columns:1fr 1fr;gap:18px}.dd ul{margin:0;padding-left:18px}.dd li{margin-bottom:6px}
-.intel{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start;margin-bottom:18px}.intel img{border-radius:6px;border:1px solid var(--rule)}.intel figure{margin:0}.intel figcaption{font-size:14px;color:var(--soft);margin-top:6px}.fit{font-size:56px;font-weight:800;line-height:1}
-@media(max-width:800px){.intel{grid-template-columns:1fr}}
-.sig{list-style:none;padding:0;margin:0}.sig li{padding:10px 0;border-bottom:1px solid var(--rule)}.sig li:last-child{border:0}.sig b{color:var(--brick)}
-@media(max-width:520px){.dd{grid-template-columns:1fr}}
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:16px}.dd ul{margin:0;padding-left:18px}
+@media(max-width:800px){.intel{grid-template-columns:1fr}}@media(max-width:520px){.dd{grid-template-columns:1fr}}
 </style>
 <section id="profiling"><div class="wrap">
-<span class="time">Section 3 · 2.5 min</span>
-<h2>Prospect profiling for personalization</h2>
-<p class="lead">Ravi reads as a high-C, high-D buyer: precise, skeptical, results-first. So the outreach got shorter, more numerical and more candid about risk.</p>
+<span class="time">3 · 2.5 min</span>
+<h2>Prospect profiling</h2>
 <div class="intel">
-<figure><img src="media/fortna_account_intel.jpg" alt="AI account intelligence report on FORTNA for Alvarez and Marsal, showing a fit score of 73"><figcaption>AI account intelligence report on FORTNA, prepared for Alvarez &amp; Marsal (refreshed Oct 22, 2026)</figcaption></figure>
-<div class="card"><h3>AI prospect analytics</h3><div class="fit">73</div><p style="color:var(--brick);font-weight:700;margin:4px 0 12px">Moderate fit · ready</p>
-<p>I ran FORTNA through an AI account-intelligence tool before writing a single message. It pulled the company profile, financials, stakeholders, tech stack, intent data and buying signals into one report scored for fit with A&amp;M.</p>
-<p style="margin:0"><b>The signal that mattered:</b> an Aug. 20, 2026 lender-backed recapitalization, with about $150M of new equity, about $1.8B of debt cut and majority ownership moving to its lenders. That is a classic turnaround and restructuring trigger.</p></div>
+<img src="media/fortna_account_intel.jpg" alt="AI account intelligence report on FORTNA showing a fit score of 73">
+<div class="card"><h3>AI fit score</h3><div class="fit">73</div><p style="color:var(--brick);font-weight:700;margin:4px 0 10px">Moderate fit · ready</p><p style="margin:0">Key signal: Aug 2026 lender-backed recap, about $1.8B of debt cut and lenders taking majority ownership.</p></div>
 </div>
-<div class="grid g2">
-<div class="card">
-<h3>ICP profile: FORTNA</h3>
-<table class="stack"><thead><tr><th>Attribute</th><th>FORTNA</th></tr></thead><tbody>
-<tr><td>Business</td><td>Distribution automation, robotics and intelligent software; HQ Atlanta, about 1.7K employees</td></tr>
-<tr><td>Ownership</td><td>Private; lender-backed recap (Aug 2026) shifting majority ownership to lenders</td></tr>
-<tr><td>Buyer</td><td>Ravi, CFO; influencers are the CRO and VP of Operations</td></tr>
-<tr><td>Trigger</td><td>14 builds stalled in testing and acceptance; collections at 90–105 days on Net-30</td></tr>
-<tr><td>Pain</td><td>$115M trapped, $1.4M/month holding cost, margins under 17%</td></tr>
-<tr><td>Stakes</td><td>Debt covenants; $30M–$80M of RFPs passed on last month</td></tr>
-</tbody></table>
-</div>
-<div class="card">
-<h3>Personalization grid: DISC read</h3>
+<div class="grid g2 mt">
+<div class="card"><h3>ICP profile</h3><table class="stack"><thead><tr><th>Attribute</th><th>FORTNA</th></tr></thead><tbody>
+<tr><td>Business</td><td>Distribution automation; Atlanta; about 1.7K employees</td></tr>
+<tr><td>Buyer</td><td>Ravi, CFO; CRO and VP of Operations influence</td></tr>
+<tr><td>Pain</td><td>$115M trapped, $1.4M/month holding cost</td></tr>
+<tr><td>Stakes</td><td>Covenants; $30M–$80M of RFPs passed on</td></tr>
+</tbody></table></div>
+<div class="card"><h3>DISC: Ravi</h3>
 <div class="disc"><div class="hi"><i>D</i>High</div><div><i>I</i>Low</div><div class="mid"><i>S</i>Mid</div><div class="hi"><i>C</i>High</div></div>
-<div class="dd" style="margin-top:16px">
-<div><b>Do</b><ul><li>Lead with the number, then the method</li><li>State assumptions before he asks</li><li>Give options with a recommendation</li><li>Respect time: agenda and outcome up front</li></ul></div>
-<div><b>Don't</b><ul><li>Small talk or hype adjectives</li><li>Round numbers without a source</li><li>Push for a big commitment first</li><li>Ignore the impact on his Ops team</li></ul></div>
+<div class="dd"><div><b>Do</b><ul><li>Lead with the number</li><li>State assumptions</li><li>Give options</li></ul></div><div><b>Don't</b><ul><li>Small talk or hype</li><li>Unsourced numbers</li><li>Ask big first</li></ul></div></div>
 </div>
 </div>
-</div>
-<div class="grid g2" style="margin-top:18px">
-<div class="card"><h3>Signals I used</h3><ul class="sig">
-<li><b>Financial:</b> collection cycle 60–75 days past terms, margin below target</li>
-<li><b>Restructuring:</b> Aug 2026 recap, about $1.8B of debt cut and new lender owners watching cash</li>
-<li><b>Strategic:</b> large RFPs declined to protect covenants</li>
-<li><b>Organizational:</b> VP of Operations already stretched, a veto risk</li>
-<li><b>Behavioral:</b> short, data-dense replies and questions about assumptions</li></ul></div>
-<div class="card"><h3>Example personalized outreach</h3>
-<p><i>"Ravi, at 90–105 days on Net-30 terms, the 14 projects in final acceptance cost FORTNA roughly $1.4M a month. We take over client sign-off chasing without adding work to your Ops PMs. Worth 20 minutes to test the math against your numbers?"</i></p>
-<p style="color:var(--soft);font-size:15px;margin:0"><b>What changed:</b> before profiling, the message led with A&amp;M's credentials. After, it led with his own numbers and pre-empted his biggest internal objection.</p></div>
-</div>
+<div class="card mt"><h3>Example outreach</h3><p style="margin:0"><i>"Ravi, at 90–105 days on Net-30, the 14 projects in final acceptance cost FORTNA about $1.4M a month. We chase client sign-offs without adding work for your Ops PMs. Worth 20 minutes to test the math?"</i></p></div>
+<ul class="take">
+<li><b>Signals used</b>Recap and debt cut, collections 60–75 days late, RFPs declined, a stretched Ops team.</li>
+<li><b>What changed</b>Outreach went from A&amp;M credentials to Ravi's own numbers.</li>
+</ul>
 </div></section>
 
 <style>
-.opc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--rule);border-radius:6px;background:var(--panel);overflow:hidden}
-.opc div{padding:20px;border-right:1px solid var(--rule)}.opc div:last-child{border:0}.opc b{display:block;color:var(--brick);margin-bottom:6px}
+.opc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--rule);border-radius:6px;background:var(--panel)}
+.opc div{padding:18px;border-right:1px solid var(--rule)}.opc div:last-child{border:0}.opc b{display:block;color:var(--brick)}
 .score{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px;align-items:center}
-.big{font-size:clamp(64px,9vw,104px);font-weight:800;line-height:1}.big small{font-size:.32em;color:var(--soft);font-weight:500}
-.eq{font-weight:700;margin:10px 0 6px}.verdict{display:inline-block;background:var(--ink);color:var(--bg);font-weight:700;border-radius:4px;padding:6px 12px;margin-top:6px}
-.qp{display:grid;grid-template-columns:minmax(0,6em) auto minmax(0,1fr);gap:6px 16px;align-items:start;padding:11px 0;border-bottom:1px solid var(--rule);font-size:15px}.qp:last-of-type{border:0}
-.qp b{font-size:17px}.dots{display:flex;gap:5px;padding-top:4px}.dots i{width:16px;height:16px;border-radius:50%;border:2px solid var(--ink)}.dots i.f{background:var(--ink)}.dots i.f.lo{background:var(--brick);border-color:var(--brick)}
-.bands{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--soft);margin-top:12px}
+.big{font-size:clamp(60px,8vw,96px);font-weight:800;line-height:1}.big small{font-size:.32em;color:var(--soft);font-weight:500}
+.eq{font-weight:700;margin:8px 0 6px}.verdict{display:inline-block;background:var(--ink);color:var(--bg);font-weight:700;border-radius:4px;padding:6px 12px}
+.bands{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--soft);margin-top:10px}
+.qp{display:grid;grid-template-columns:minmax(0,5em) auto minmax(0,1fr);gap:6px 14px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}.qp:last-child{border:0}
+.dots{display:flex;gap:5px;padding-top:3px}.dots i{width:15px;height:15px;border-radius:50%;border:2px solid var(--ink)}.dots i.f{background:var(--ink)}.dots i.lo{background:var(--brick);border-color:var(--brick)}
 @media(max-width:700px){.opc{grid-template-columns:1fr}.opc div{border-right:0;border-bottom:1px solid var(--rule)}.score{grid-template-columns:1fr}}
 </style>
 <section id="qualification"><div class="wrap">
-<span class="time">Section 4 · 4 min</span>
+<span class="time">4 · 4 min</span>
 <h2>Enterprise deal qualification</h2>
-<p class="lead">A strong qualified prospect on the QP Formula: strong on the decision-maker and value, with gaps in power and plan. The Ops leader can still stop it.</p>
-<span class="draft">My scoring from the case facts; adjust any score you'd grade differently</span>
-<h3 style="margin-top:8px">OPC: objective, problem, consequence</h3>
 <div class="opc">
-<div><b>Objective</b>Protect covenants, restore 18–20% enterprise margins and bid on growth again.</div>
-<div><b>Problem</b>$115M stuck in 14 stalled sign-offs; collecting in 90–105 days against Net-30.</div>
-<div><b>Consequence</b>$1.4M a month in holding costs and $30M–$80M of RFPs passed on.</div>
+<div><b>Objective</b>Protect covenants, restore 18–20% margins, bid on growth.</div>
+<div><b>Problem</b>$115M stuck in 14 stalled sign-offs; 90–105 days to collect.</div>
+<div><b>Consequence</b>$1.4M a month lost; $30M–$80M of RFPs passed on.</div>
 </div>
-<div class="card score" style="margin-top:18px">
-<div><h3>Deal score: QP Formula</h3><div class="big" id="total"></div><p class="eq" id="eq"></p><span class="verdict" id="verdict"></span>
-<div class="bands"><span>0–5 Disqualify</span><span>6–15 Risky</span><span>16+ Strong qualified prospect</span></div>
-<p style="font-size:14px;color:var(--soft);margin:12px 0 0">Each category scored 0–3: 0 dead, 1 weak, 2 moderate with gaps, 3 strong.</p></div>
+<div class="card score mt">
+<div><h3>QP Formula</h3><div class="big" id="total"></div><p class="eq" id="eq"></p><span class="verdict" id="verdict"></span>
+<div class="bands"><span>0–5 Disqualify</span><span>6–15 Risky</span><span>16+ Strong</span></div></div>
 <div id="bars"></div>
 </div>
-<div class="grid g2" style="margin-top:18px">
-<div class="card"><h3>Value prompter</h3><table class="stack"><thead><tr><th>Lever</th><th>Value to Ravi</th></tr></thead><tbody>
-<tr><td>Fee vs. cost</td><td>$400K fee ≈ 9 days of current delay cost</td></tr>
-<tr><td>Conservative case</td><td>~$1.0M margin recovered, 150% ROI</td></tr>
-<tr><td>Expected case</td><td>Cycle to 45 days, ~$3.5M margin, 775% ROI</td></tr>
-<tr><td>Strategic</td><td>Capacity to bid $40M+ in RFPs again</td></tr>
+<div class="grid g2 mt">
+<div class="card"><h3>Value prompter</h3><table class="stack"><thead><tr><th>Lever</th><th>Value</th></tr></thead><tbody>
+<tr><td>Fee vs. cost</td><td>$400K ≈ 9 days of delay cost</td></tr>
+<tr><td>Conservative</td><td>~$1.0M margin, 150% ROI</td></tr>
+<tr><td>Expected</td><td>~$3.5M margin, 775% ROI</td></tr>
 </tbody></table></div>
-<div class="card"><h3>Gap plan</h3><table class="stack"><thead><tr><th>Gap</th><th>Action</th><th>Owner</th></tr></thead><tbody>
-<tr><td>VP of Ops buy-in</td><td>Joint meeting Thursday; show "stop if hours rise" safeguard</td><td>Jacob + Ravi</td></tr>
-<tr><td>CRO not engaged</td><td>Frame pilot as reopening the RFP pipeline</td><td>Jacob</td></tr>
-<tr><td>ERP access</td><td>Confirm IT access before kickoff</td><td>Ravi's IT lead</td></tr>
-<tr><td>Root cause unproven</td><td>Week-one review of 3 pilot projects</td><td>A&amp;M team</td></tr>
+<div class="card"><h3>Gap plan</h3><table class="stack"><thead><tr><th>Gap</th><th>Action</th></tr></thead><tbody>
+<tr><td>VP of Ops buy-in</td><td>Thursday meeting; "stop if hours rise" clause</td></tr>
+<tr><td>CRO not engaged</td><td>Frame pilot as reopening his pipeline</td></tr>
+<tr><td>Root cause unproven</td><td>Week-one review of 3 pilot projects</td></tr>
 </tbody></table></div>
 </div>
-<div class="grid g3" style="margin-top:18px">
-<div class="card"><h3>Biggest risk</h3><p>The VP of Operations sees A&amp;M as more meetings and more scrutiny, and quietly vetoes. Second risk: delays turn out to be engineering defects, not sign-off friction.</p></div>
-<div class="card"><h3>Biggest opportunity</h3><p>The pain is quantified, the CFO owns the budget, and the fee pays back in under two weeks of avoided cost. A successful pilot scales to all 14 projects.</p></div>
-<div class="card"><h3>How I'd advance it</h3><p>Lock the financial model with Ravi, run the Thursday meeting with the CRO and VP of Operations, then launch a 3-project pilot with a mutual success metric: days to collect.</p></div>
-</div>
+<ul class="take">
+<li><b>Biggest risk</b>The VP of Operations quietly vetoes.</li>
+<li><b>Biggest opportunity</b>Quantified pain, and the CFO owns the budget.</li>
+<li><b>Next move</b>Agree the model, align leadership Thursday, launch a 3-project pilot.</li>
+</ul>
 </div></section>
 
 <style>
-.rsg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:22px}.rsg .card b{font-size:26px;font-weight:800;display:block}.rsg .card small{color:var(--brick);font-weight:700}
+.rsg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:18px}.rsg .card b{font-size:22px;display:block}.rsg small{color:var(--brick);font-weight:700}
 .player{background:#000;border-radius:6px;overflow:hidden}
-.deck{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px}.deck figure{flex:0 0 min(78%,380px);margin:0;scroll-snap-align:start}.deck img{border-radius:4px;border:1px solid var(--rule)}.deck figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+.deck{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px}.deck figure{flex:0 0 min(78%,360px);margin:0;scroll-snap-align:start}.deck img{border-radius:4px;border:1px solid var(--rule)}.deck figcaption{font-size:14px;color:var(--soft);margin-top:6px}
 .dk{display:flex;gap:8px;justify-content:flex-end;margin:16px 0 8px}.dk button{font:inherit;font-weight:700;background:var(--panel);color:var(--ink);border:1px solid var(--rule);border-radius:4px;min-width:44px;min-height:44px;cursor:pointer}
 @media(max-width:700px){.rsg{grid-template-columns:1fr}}
 </style>
 <section id="presentation"><div class="wrap">
-<span class="time">Section 5 · 3 min</span>
+<span class="time">5 · 3 min</span>
 <h2>Sales presentation: Ready, Set, Go</h2>
-<p class="lead">A nine-slide business case for Ravi, built to end on one decision: approve a 3-project pilot.</p>
 <div class="rsg">
-<div class="card"><small>Ready · 30 sec</small><b>Hook</b>"$1.4M a month." Pause, then name the cost of 14 projects that are built but not signed off.</div>
-<div class="card"><small>Set · 45 sec</small><b>Purpose and agenda</b>Goal, three-part agenda, his four priorities played back, then "anything you'd add?"</div>
-<div class="card"><small>Go · ~6 min</small><b>Case and ask</b>Problem, missed growth, plan, before/after, ROI, assumptions, then "Does this model work for you, Ravi?"</div>
+<div class="card"><small>Ready</small><b>Hook</b>"$1.4M a month."</div>
+<div class="card"><small>Set</small><b>Agenda</b>Goal, his four priorities, "anything to add?"</div>
+<div class="card"><small>Go</small><b>Case and ask</b>Problem, plan, ROI, assumptions, "Does this work for you?"</div>
 </div>
 <div class="player"><video controls preload="metadata" playsinline poster="media/slide-01.jpg" src="media/fortna_pitch.mp4"></video></div>
-<p style="font-size:14px;color:var(--soft);margin-top:8px">Recording: FORTNA business case presented to Ravi, 6:31</p>
 <div class="dk"><button id="prev" aria-label="Previous slide">‹</button><button id="next" aria-label="Next slide">›</button></div>
 <div class="deck" id="deck" tabindex="0" aria-label="Slide deck"></div>
-<div class="grid g2" style="margin-top:12px">
-<div class="card"><h3>How I structured the meeting</h3><p>Every slide maps to one of Ravi's four stated priorities. The ROI slide leads with the conservative case because that's the one a CFO will hold you to, and the assumptions slide comes before the ask so he isn't surprised later.</p></div>
-<div class="card"><h3>What I learned about R-S-G sequencing</h3><p>Set is where trust is won. Replaying his priorities and asking what I missed earned permission to present. Putting the hook before the agenda made the agenda feel like the answer to a question he now had.</p></div>
-</div>
+<ul class="take">
+<li><b>Structure</b>Every slide maps to one of Ravi's four priorities and ends on one decision.</li>
+<li><b>Sequencing lesson</b>Hook before agenda; assumptions before the ask.</li>
+</ul>
 </div></section>
 
 <style>
-.stills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:18px}.stills figure{margin:0}.stills img{border-radius:4px;border:1px solid var(--rule);aspect-ratio:16/9;object-fit:cover}.stills figcaption{font-size:14px;color:var(--soft);margin-top:6px}
-.tick li{margin-bottom:8px}
+.stills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.stills figure{margin:0}.stills img{border-radius:4px;border:1px solid var(--rule);aspect-ratio:16/9;object-fit:cover}.stills figcaption{font-size:14px;color:var(--soft);margin-top:6px}
 @media(max-width:700px){.stills{grid-template-columns:1fr}}
 </style>
 <section id="body-language"><div class="wrap">
-<span class="time">Section 6 · 1.5 min</span>
-<h2>Body language in presentations</h2>
-<p class="lead">On camera, the slide is the stage and my face is the proof. I worked on looking at the lens, not at my notes.</p>
+<span class="time">6 · 1.5 min</span>
+<h2>Body language</h2>
 <div class="stills">
-<figure><img src="media/still_20.jpg" alt="Opening hook with presenter camera"><figcaption>0:20 · Hook: steady eye line, pause before the number</figcaption></figure>
-<figure><img src="media/still_150.jpg" alt="Plan slide with presenter camera"><figcaption>2:30 · Plan: open hand gestures while walking through safeguards</figcaption></figure>
-<figure><img src="media/still_300.jpg" alt="Assumptions slide with presenter camera"><figcaption>5:00 · Assumptions: slower pace, lean in on the risks</figcaption></figure>
+<figure><img src="media/still_20.jpg" alt="Presenter during the opening hook"><figcaption>Hook: eye line, pause</figcaption></figure>
+<figure><img src="media/still_150.jpg" alt="Presenter during the plan slide"><figcaption>Plan: open gestures</figcaption></figure>
+<figure><img src="media/still_300.jpg" alt="Presenter during the assumptions slide"><figcaption>Risks: slower pace</figcaption></figure>
 </div>
-<div class="grid g2">
-<div class="card"><h3>What I improved</h3><ul class="tick"><li>Camera at eye level with a clean, lit background</li><li>Pauses after the hook and after the ask</li><li>Fewer filler words on the ROI slide</li><li>Smile and nod while setting the agenda to signal collaboration</li></ul></div>
-<div class="card"><h3>What I still need to work on</h3><ul class="tick"><li>Glancing down at notes during dense slides</li><li>Pace: I speed up when numbers stack up</li><li>Letting silence sit after the close instead of filling it</li><li>Using gestures to point the buyer to the key figure</li></ul></div>
-</div>
+<ul class="take">
+<li><b>Improved</b>Camera at eye level, pauses after the hook and ask, fewer filler words.</li>
+<li><b>Still working on</b>Glancing at notes, and speeding up on dense numbers.</li>
+</ul>
 </div></section>
 
-<style>
-.vec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:var(--panel);margin-bottom:18px}
-.vec div{padding:16px;border-right:1px solid var(--rule)}.vec div:last-child{border:0}.vec b{display:block;font-size:15px}.vec span{font-size:14px;color:var(--soft)}
-.vec .on{background:var(--tint)}
-@media(max-width:760px){.vec{grid-template-columns:1fr 1fr}.vec div:nth-child(2){border-right:0}.vec div{border-bottom:1px solid var(--rule)}}
-</style>
 <section id="objections"><div class="wrap">
-<span class="time">Section 7 · 3 min</span>
+<span class="time">7 · 3 min</span>
 <h2>Late-stage objection handling</h2>
-<p class="lead">Late objections are rarely about price. They're about who in the building could get hurt by saying yes.</p>
-<div class="vec">
-<div class="on"><b>Political</b><span>VP of Ops fears blame and workload</span></div>
-<div class="on"><b>Financial</b><span>Fee timing against covenant headroom</span></div>
-<div><b>Risk</b><span>Root cause may be engineering</span></div>
-<div><b>Status quo</b><span>"We can chase sign-offs ourselves"</span></div>
-</div>
-<div class="scroll"><table class="stack"><thead><tr><th>Objection</th><th>Threat vector</th><th>Written response</th></tr></thead><tbody id="obj"></tbody></table></div>
-<div class="grid g3" style="margin-top:18px">
-<div class="card"><h3>Threat vector logic</h3><p>I map each objection to what the buyer is protecting: budget, reputation, team or control. The answer has to defend that thing, not argue the stated words.</p></div>
-<div class="card"><h3>Emotional sequencing</h3><p>Acknowledge, then label the feeling, then ask a calibrated question, and only then give evidence. Facts land once he feels heard.</p></div>
-<div class="card"><h3>What I learned</h3><p>The best late-stage response is often an earlier slide. Naming the Ops safeguard during the pitch defused the hardest objection before it was raised.</p></div>
-</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Objection</th><th>Threat vector</th><th>Response</th></tr></thead><tbody id="obj"></tbody></table></div>
+<ul class="take">
+<li><b>Threat vector logic</b>Answer what the buyer is protecting, not the words.</li>
+<li><b>Emotional sequencing</b>Acknowledge, label, ask, then give evidence.</li>
+<li><b>Lesson</b>The best answer is often an earlier slide.</li>
+</ul>
 </div></section>
 
 <style>
-.np{background:var(--ink);color:var(--bg);border-radius:6px;padding:clamp(24px,4vw,44px);margin-bottom:18px}.np q{display:block;font-size:clamp(21px,2.8vw,30px);font-weight:700;line-height:1.3;max-width:40ch;quotes:none}.np small{display:block;margin-top:14px;opacity:.75}
-.trade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}.trade div{padding:10px 0;border-bottom:1px solid var(--rule)}.trade div:nth-child(odd){padding-right:14px}
+.np{background:var(--ink);color:var(--bg);border-radius:6px;padding:clamp(22px,4vw,40px);margin-bottom:16px}.np q{display:block;font-size:clamp(20px,2.6vw,28px);font-weight:700;line-height:1.3;max-width:40ch;quotes:none}.np small{display:block;margin-top:12px;opacity:.75}
 </style>
 <section id="negotiation"><div class="wrap">
-<span class="time">Section 8 · 3 min</span>
+<span class="time">8 · 3 min</span>
 <h2>Negotiation lab</h2>
-<div class="np"><q>We help companies get paid for the work they've already done, so their people can stop surviving and start building again.</q><small>My Noble Purpose statement for the FORTNA engagement</small></div>
+<div class="np"><q>We help companies get paid for work they've already done, so their people can stop surviving and start building again.</q><small>Noble Purpose</small></div>
 <div class="grid g2">
 <div class="card"><h3>Planning sheet</h3><table class="stack"><thead><tr><th>Item</th><th>Plan</th></tr></thead><tbody>
-<tr><td>Target</td><td>$400K fee, 3-project pilot, expansion to all 14</td></tr>
+<tr><td>Target</td><td>$400K fee, 3-project pilot</td></tr>
 <tr><td>Walk-away</td><td>No fee cut without a scope cut</td></tr>
-<tr><td>BATNA</td><td>Other T&amp;R prospects in pipeline; Ravi's BATNA is in-house chasing</td></tr>
-<tr><td>Anchor</td><td>Cost of delay: $1.4M a month</td></tr>
+<tr><td>Anchor</td><td>$1.4M a month cost of delay</td></tr>
 </tbody></table></div>
-<div class="card"><h3>Interest-based work</h3>
-<div class="trade"><div><b>Ravi's position</b></div><div><b>Underlying interest</b></div>
-<div>"Lower the fee"</div><div>Covenant headroom this quarter</div>
-<div>"Smaller pilot"</div><div>Proof before he risks credibility with the board</div>
-<div>"Ops must agree"</div><div>Keep his VP of Operations</div></div>
-<p style="margin:14px 0 0"><b>Trades offered:</b> phase the fee by milestone, tie a portion to days-to-collect, keep the 3-project scope.</p></div>
+<div class="card"><h3>Positions vs. interests</h3><table class="stack"><thead><tr><th>He says</th><th>He needs</th></tr></thead><tbody>
+<tr><td>"Lower the fee"</td><td>Covenant headroom this quarter</td></tr>
+<tr><td>"Smaller pilot"</td><td>Proof before the board</td></tr>
+<tr><td>"Ops must agree"</td><td>Keep his VP of Operations</td></tr>
+</tbody></table></div>
 </div>
-<div class="grid g3" style="margin-top:18px">
-<div class="card"><h3>How I uncovered interests</h3><p>Calibrated "how" and "what" questions: "What would have to be true for the board to back this?" Then I summarized until he said "that's right."</p></div>
-<div class="card"><h3>How I protected value</h3><p>I never cut price without getting something back. Fee flexibility came only as timing or performance terms, and the anchor stayed on the monthly cost of delay.</p></div>
-<div class="card"><h3>How Noble Purpose changed my approach</h3><p>It shifted me from winning the fee to solving his problem. That made me comfortable proposing the "stop if Ops hours rise" clause, which built more trust than any discount.</p></div>
-</div>
+<ul class="take">
+<li><b>Uncovered interests</b>Calibrated "what" and "how" questions.</li>
+<li><b>Protected value</b>Traded timing and performance terms, never price alone.</li>
+<li><b>Noble Purpose</b>Shifted me from defending a fee to solving his problem.</li>
+</ul>
 </div></section>
 
 <style>
-.needs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}.needs .card b{display:block;font-size:20px;margin-bottom:6px}.needs .card small{display:block;color:var(--brick);font-weight:700;margin-bottom:8px}
-.fate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--rule);border-radius:6px;background:var(--panel);overflow:hidden}
-.fate div{padding:18px;border-right:1px solid var(--rule)}.fate div:last-child{border:0}.fate b{font-size:30px;font-weight:800;color:var(--brick);display:block;line-height:1}
+.needs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:16px}.needs .card b{display:block;font-size:19px}.needs small{display:block;color:var(--brick);font-weight:700;margin-bottom:6px}
+.fate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--rule);border-radius:6px;background:var(--panel)}
+.fate div{padding:16px;border-right:1px solid var(--rule)}.fate div:last-child{border:0}.fate b{font-size:28px;color:var(--brick);display:block;line-height:1}
 @media(max-width:860px){.needs,.fate{grid-template-columns:1fr 1fr}.fate div:nth-child(2){border-right:0}.fate div{border-bottom:1px solid var(--rule)}}
 </style>
 <section id="influence"><div class="wrap">
-<span class="time">Section 9 · ~3 min</span>
-<h2>Influence psychology labs</h2>
-<p class="lead">People buy to meet a social need. Reading which one is active tells me what to emphasize, and what to never fake.</p>
-<span class="draft">Add your Gem feedback screenshot here</span>
+<span class="time">9 · 3 min</span>
+<h2>Influence psychology</h2>
 <div class="needs" id="needs"></div>
-<h3>F.A.T.E. applied to Ravi</h3>
 <div class="fate">
-<div><b>F</b><strong>Focus</strong><p style="margin:6px 0 0">Open on his number, not ours: $1.4M a month.</p></div>
-<div><b>A</b><strong>Authority</strong><p style="margin:6px 0 0">Earned through candor: assumptions shown before the ask.</p></div>
-<div><b>T</b><strong>Tribe</strong><p style="margin:6px 0 0">Treasury, Sales and Ops each win; no one loses face.</p></div>
-<div><b>E</b><strong>Emotion</strong><p style="margin:6px 0 0">From defense to offense: "bid on growth again."</p></div>
+<div><b>F</b>Focus: his number first</div>
+<div><b>A</b>Authority: assumptions shown</div>
+<div><b>T</b>Tribe: Treasury, Sales, Ops all win</div>
+<div><b>E</b>Emotion: defense to offense</div>
 </div>
-<div class="grid g3" style="margin-top:18px">
-<div class="card"><h3>Gem summary</h3><p>My Gem feedback pointed out that I lean on logic and under-use emotion. Adding the "finance on defense, sales can't play offense" line gave the case a human stake.</p></div>
-<div class="card"><h3>Adapting to social needs</h3><p>For Ravi (control and certainty) I offered choices and a stop clause. For the VP of Operations (belonging and safety) I'd lead with protecting her team's time.</p></div>
-<div class="card"><h3>Ethical authority</h3><p>Every figure traces to the case data, the conservative scenario comes first, and I state what would have to be true. Influence that can't survive an audit isn't influence I'll use.</p></div>
-</div>
+<ul class="take">
+<li><b>Gem feedback</b>Too much logic, not enough emotion. I added a human stake.</li>
+<li><b>Ethical authority</b>Every number traces to the data; conservative case first.</li>
+</ul>
 </div></section>
 
 <style>
-.closing{background:var(--brick);color:#fff;border-top:0}.closing .card{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#fff}.closing .time{color:#fff;opacity:.85}
-.thanks{font-size:clamp(20px,2.4vw,26px);line-height:1.4;max-width:46ch;margin-top:30px}
-footer{background:var(--ink);color:var(--bg);padding:28px 0;font-size:15px}footer a{color:inherit}
+.closing{background:var(--brick);color:#fff;border-top:0}.closing .time{color:#fff;opacity:.85}.closing .take li{border-color:#fff}.closing .take b{color:#fff;opacity:.85}
+.thanks{font-size:clamp(19px,2.2vw,24px);line-height:1.4;max-width:46ch;margin-top:28px}
+footer{background:var(--ink);color:var(--bg);padding:26px 0;font-size:15px}footer a{color:inherit}
 </style>
 <section id="readiness" class="closing"><div class="wrap">
-<span class="time">Section 10 · 1 min</span>
+<span class="time">10 · 1 min</span>
 <h2>AE readiness reflection</h2>
-<div class="grid g2" style="margin-top:20px">
-<div class="card"><h3>What I learned about buyers</h3><p>Enterprise buyers don't fear the price; they fear being wrong in front of their peers. My job is to make yes the safe choice.</p></div>
-<div class="card"><h3>What I learned about myself</h3><p>My accounting brain is a sales asset when I lead with the buyer's numbers, and a liability when I lead with my own analysis.</p></div>
-<div class="card"><h3>What I'm committed to improving</h3><p>Holding silence after the ask, multi-threading earlier, and keeping my pace steady when the numbers get dense.</p></div>
-<div class="card"><h3>Why I'm ready for an AE role</h3><p>I can run a deal end to end: research, outreach, discovery, a defensible business case, objections and a negotiated close. I did it here for a CFO, and I'll do it for your buyers.</p></div>
-</div>
-<p class="thanks">Thank you for a semester of hard feedback and real reps. You pushed me to sell like a professional, not a student, and I'm grateful.</p>
+<ul class="take">
+<li><b>Buyers</b>They fear being wrong more than the price.</li>
+<li><b>Myself</b>My accounting brain sells when I lead with their numbers.</li>
+<li><b>Improving</b>Silence after the ask; multi-threading earlier.</li>
+<li><b>Why I'm ready</b>I ran one deal end to end, from research to negotiated close.</li>
+</ul>
+<p class="thanks">Thank you for a semester of hard feedback and real reps.</p>
 </div></section>
-<footer><div class="wrap">Jacob Walker · Accounting, BYU-Idaho · <a href="https://www.linkedin.com/in/walkersjacob">linkedin.com/in/walkersjacob</a></div></footer>
+<footer><div class="wrap">Jacob Walker · BYU-Idaho · <a href="https://www.linkedin.com/in/walkersjacob">linkedin.com/in/walkersjacob</a></div></footer>
 
 <script>
 {
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const secs=[['identity','Identity'],['messaging','Messaging'],['profiling','Profiling'],['qualification','Qualification'],['presentation','Presentation'],['body-language','Body language'],['objections','Objections'],['negotiation','Negotiation'],['influence','Influence'],['readiness','Readiness']];
 document.getElementById('nav').innerHTML=secs.map(([id,t])=>`<a href="#${id}">${t}</a>`).join('');
 
-const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-
-const sc=[['VMD',3,'Ravi, the CFO and budget owner, is engaged and named the four priorities the case is built on.'],['Value',3,'Quantified: $1.4M a month in holding costs against a $400K fee; even the conservative case returns 150%.'],['Power',2,'Ravi can sign, but the VP of Operations can veto and the CRO isn\'t engaged yet.'],['Plan',2,'Next steps are set (model today, leadership meeting Thursday, then pilot), but not yet agreed.']];
+const sc=[['VMD',3,'CFO and budget owner is engaged.'],['Value',3,'$1.4M a month vs. a $400K fee.'],['Power',2,'VP of Ops can veto; CRO not engaged.'],['Plan',2,'Next steps set, not yet agreed.']];
 const qp=sc.reduce((a,s)=>a*s[1],1);
 document.getElementById('total').innerHTML=qp+'<small> QP</small>';
 document.getElementById('eq').textContent=sc.map(s=>s[0]+' '+s[1]).join(' × ')+' = '+qp;
 document.getElementById('verdict').textContent=qp<=5?'Disqualify':qp<=15?'Risky, needs strengthening':'Strong qualified prospect';
-document.getElementById('bars').innerHTML=sc.map(([n,v,w])=>`<div class="qp"><b>${n}</b><span class="dots" aria-label="${v} of 3">${[1,2,3].map(k=>`<i class="${k<=v?'f'+(v<3?' lo':''):''}"></i>`).join('')}</span><span>${w}</span></div>`).join('')+'<p style="font-size:14px;color:var(--soft);margin:10px 0 0">Red marks the categories the gap plan below strengthens.</p>';
+document.getElementById('bars').innerHTML=sc.map(([n,v,w])=>`<div class="qp"><b>${n}</b><span class="dots" aria-label="${v} of 3">${[1,2,3].map(k=>`<i class="${k<=v?(v<3?'f lo':'f'):''}"></i>`).join('')}</span><span>${w}</span></div>`).join('');
 
-const titles=['Hook: $1.4M a month','Agenda and his priorities','$115M stuck at the finish line','Cash on defense','The plan and safeguard','Before and after','ROI in three scenarios','Assumptions and pilot test','The ask'];
+const titles=['Hook','Agenda','The problem','Missed growth','The plan','Before and after','ROI','Assumptions','The ask'];
 const deck=document.getElementById('deck');
 deck.innerHTML=titles.map((t,i)=>`<figure><img loading="lazy" src="media/slide-0${i+1}.jpg" alt="Slide ${i+1}: ${t}"><figcaption>${i+1} · ${t}</figcaption></figure>`).join('');
 const step=d=>deck.scrollBy({left:d*(deck.firstElementChild.offsetWidth+14),behavior:'smooth'});
@@ -367,13 +303,13 @@ document.getElementById('prev').onclick=()=>step(-1);document.getElementById('ne
 deck.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 
 const obj=[
-['"My VP of Operations won\'t support another consultant in her meetings."','Political: team and control','"It sounds like protecting her team\'s time matters as much as the cash. That\'s why the pilot has a stop clause: if her hours go up, we stop. What would she need to see in week one to be comfortable?"'],
-['"$400K is hard to justify this quarter with covenants tight."','Financial: covenant headroom','"Fair, covenant headroom is the whole reason we\'re here. The fee is about 9 days of delay cost. Would phasing it against collected milestones make it easier to approve now?"'],
-['"What if the delays are engineering problems, not sign-offs?"','Risk: wrong diagnosis','"Then you shouldn\'t pay us to chase signatures. Week one reviews all 3 pilot projects for root cause. If it\'s engineering, you\'ll know before the bulk of the fee is spent."'],
-['"We could just have our PMs chase sign-offs harder."','Status quo','"You could. How has that gone over the last two quarters? If PMs chase, who\'s running the installs in the meantime?"']];
+['"My VP of Ops won\'t support this."','Political','The stop clause: if her hours rise, we stop. What would she need to see in week one?'],
+['"$400K is hard this quarter."','Financial','It\'s about 9 days of delay cost. Would phasing the fee by milestone help?'],
+['"What if it\'s an engineering problem?"','Risk','Week one confirms root cause before most of the fee is spent.'],
+['"Our PMs can chase sign-offs."','Status quo','How has that gone? Who runs installs while they chase?']];
 document.getElementById('obj').innerHTML=obj.map(r=>`<tr>${r.map((c,i)=>`<td${i===0?' style="font-weight:700"':''}>${esc(c)}</td>`).join('')}</tr>`).join('');
 
-const needs=[['Certainty','Ravi, CFO','Show the conservative case first and state every assumption.'],['Control','Ravi, CFO','Offer options and a stop clause; let him choose the pace.'],['Safety','VP of Operations','Promise no new forms or meetings, and mean it.'],['Recognition','CRO','Frame the pilot as reopening his pipeline.']];
+const needs=[['Certainty','Ravi','Conservative case first'],['Control','Ravi','Options and a stop clause'],['Safety','VP of Ops','No new forms or meetings'],['Recognition','CRO','Pilot reopens his pipeline']];
 document.getElementById('needs').innerHTML=needs.map(([n,w,h])=>`<div class="card"><small>${w}</small><b>${n}</b>${h}</div>`).join('');
 }
 </script>
